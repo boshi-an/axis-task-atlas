@@ -48,10 +48,11 @@ window.AXIS_ATLAS = {
         ]
       },
       "render": {
-        "file": "images/i2rt_grasp1000.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_grasp1000.webp?v=2e0298ade3",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Grasp1000 reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -99,10 +100,11 @@ window.AXIS_ATLAS = {
         "sources": []
       },
       "render": {
-        "file": "images/i2rt_jf_pick.webp",
+        "file": "images/i2rt_jf_pick.webp?v=dacde67b8c",
         "kind": "Simulator reset",
-        "source": "Seeded RTX render on axis, seed 42, environment 0, JF 6671",
-        "caption": "Shared I2RT desk at reset, object 6671. The inset shows the butter at its measured pose."
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera. This task targets the butter (JF object 6671).",
+        "alt": "JF object pick reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "sourceExpertLabel": "No I2RT expert",
@@ -150,10 +152,11 @@ window.AXIS_ATLAS = {
         "sources": []
       },
       "render": {
-        "file": "images/i2rt_jf_place.webp",
+        "file": "images/i2rt_jf_place.webp?v=dacde67b8c",
         "kind": "Simulator reset",
-        "source": "Seeded RTX render on axis, seed 42, environment 0, JF 6703",
-        "caption": "Shared I2RT desk at reset, object 6703. The inset shows the marker at its measured pose."
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera. This task targets the marker (JF object 6703).",
+        "alt": "JF object placement reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "sourceExpertLabel": "No I2RT expert",
@@ -230,10 +233,11 @@ window.AXIS_ATLAS = {
         }
       },
       "render": {
-        "file": "images/5033.webp",
-        "caption": "Task scene rendered by the native Viser adapter.",
-        "kind": "Viser snapshot",
-        "source": "environment-snapshots/task5033-scene.jpg"
+        "file": "images/5033.webp?v=1974c590b1",
+        "caption": "Simulator reset in the shared Franka workspace, viewed from the standard atlas camera.",
+        "kind": "Simulator reset",
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Chess-piece placement reset in the shared Franka workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "franka_panda",
@@ -337,10 +341,11 @@ window.AXIS_ATLAS = {
         ]
       },
       "render": {
-        "file": "images/i2rt_wood_stack_second.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The inset shows the working object in the same reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_wood_stack_second.webp?v=4305edbb95",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Stack the second block reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -483,10 +488,11 @@ window.AXIS_ATLAS = {
         ]
       },
       "render": {
-        "file": "images/panda_grasp1000.webp",
-        "caption": "Measured Grasp1000 evaluation frame.",
-        "kind": "Evaluation frame",
-        "source": "reports/shared-i2rt/grasp1000-integration/panda.mp4"
+        "file": "images/panda_grasp1000.webp?v=ba9f98a920",
+        "caption": "Simulator reset in the shared Franka workspace, viewed from the standard atlas camera.",
+        "kind": "Simulator reset",
+        "source": "Isaac simulator, reset seed 74510, slot 1, Axis revision 6d4c7de70b55.",
+        "alt": "Grasp1000 reset in the shared Franka workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "franka_panda",
@@ -531,10 +537,11 @@ window.AXIS_ATLAS = {
         ]
       },
       "render": {
-        "file": "images/i2rt_inserting.webp",
-        "caption": "Simulator reset viewed from across the table. From the arms, the key is on the left and the slot is on the right, 24 cm apart at the same reach depth.",
+        "file": "images/i2rt_inserting.webp?v=4a01dc1c0c",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera. The key and slot are 24 cm apart at the same reach depth.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Key insertion reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -678,10 +685,11 @@ window.AXIS_ATLAS = {
         }
       },
       "render": {
-        "file": "images/panda_wood_stack_second.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The inset shows the working object in the same reset.",
+        "file": "images/panda_wood_stack_second.webp?v=7a9d5620ad",
+        "caption": "Simulator reset in the shared Franka workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 70120, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Stack the second block reset in the shared Franka workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "franka_fr3v2",
@@ -749,10 +757,11 @@ window.AXIS_ATLAS = {
         ]
       },
       "render": {
-        "file": "images/franka1000.webp",
-        "caption": "Measured Grasp1000 evaluation frame from the Panda wrapper of the native task.",
-        "kind": "Evaluation frame",
-        "source": "reports/shared-i2rt/grasp1000-integration/panda.mp4"
+        "file": "images/franka1000.webp?v=b6e599f98e",
+        "caption": "Simulator reset in the shared Franka workspace, viewed from the standard atlas camera.",
+        "kind": "Simulator reset",
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Grasp1000 training environment reset in the shared Franka workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "franka_panda",
@@ -821,10 +830,11 @@ window.AXIS_ATLAS = {
         }
       },
       "render": {
-        "file": "images/panda_wood_pick.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The inset shows the working object in the same reset.",
+        "file": "images/panda_wood_pick.webp?v=0a6e73a158",
+        "caption": "Simulator reset in the shared Franka workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 70080, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Wood block pick reset in the shared Franka workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "franka_fr3v2",
@@ -876,10 +886,11 @@ window.AXIS_ATLAS = {
         ]
       },
       "render": {
-        "file": "images/i2rt_wood_pick.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The inset shows the working object in the same reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_wood_pick.webp?v=b767766e72",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Wood block pick reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -947,10 +958,11 @@ window.AXIS_ATLAS = {
         }
       },
       "render": {
-        "file": "images/panda_wood_place_base.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The inset shows the working object in the same reset.",
+        "file": "images/panda_wood_place_base.webp?v=65ab8e52b1",
+        "caption": "Simulator reset in the shared Franka workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 70100, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Place the base block reset in the shared Franka workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "franka_fr3v2",
@@ -1002,10 +1014,11 @@ window.AXIS_ATLAS = {
         ]
       },
       "render": {
-        "file": "images/i2rt_wood_place_base.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The inset shows the working object in the same reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_wood_place_base.webp?v=2b4e973738",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Place the base block reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -1080,10 +1093,11 @@ window.AXIS_ATLAS = {
         }
       },
       "render": {
-        "file": "images/5716.webp",
-        "caption": "Task scene rendered by the native Viser adapter.",
-        "kind": "Viser snapshot",
-        "source": "environment-snapshots/task5716-scene.jpg"
+        "file": "images/5716.webp?v=fcf4732e96",
+        "caption": "Simulator reset in the shared Franka workspace, viewed from the standard atlas camera.",
+        "kind": "Simulator reset",
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Apple to basket reset in the shared Franka workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "franka_panda",
@@ -1145,10 +1159,11 @@ window.AXIS_ATLAS = {
         }
       },
       "render": {
-        "file": "images/i2rt_task5716.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_task5716.webp?v=7bf6fa208d",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Apple to basket reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -1209,10 +1224,11 @@ window.AXIS_ATLAS = {
         }
       },
       "render": {
-        "file": "images/i2rt_task5033.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_task5033.webp?v=0c5fefccbc",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Chess-piece placement reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -1271,10 +1287,11 @@ window.AXIS_ATLAS = {
         "sources": []
       },
       "render": {
-        "file": "images/i2rt_task10717.webp",
-        "caption": "Simulator reset viewed from across the table. The red, red and blue buttons form a row across the arms. Each digit card sits 12 cm farther from the arms than its red button.",
+        "file": "images/i2rt_task10717.webp?v=358dbb5b09",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera. Each digit card is 12 cm farther from the arms than its red button.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Press by number reset in the shared I2RT workspace"
       },
       "taskRevision": "43db29dcbfdd9bf41fe39f8877143f15ed884c22",
       "embodimentId": "i2rt_yam",
@@ -1435,10 +1452,11 @@ window.AXIS_ATLAS = {
         "sources": []
       },
       "render": {
-        "file": "images/i2rt_watch_place.webp",
-        "caption": "Seed 42 held reset on the shared tabletop. The executing gripper holds the candy container above the rectangular tray.",
+        "file": "images/i2rt_watch_place.webp?v=cb4959745d",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "RTX render from the measured shared Isaac scene on axis, R2 seed 42, slot 0."
+        "source": "Isaac simulator, reset seed 64000, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Five-object tray Place reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -1593,10 +1611,11 @@ window.AXIS_ATLAS = {
         }
       },
       "render": {
-        "file": "images/i2rt_pick10.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_pick10.webp?v=6370f5d6ba",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Pick10 reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -1812,10 +1831,11 @@ window.AXIS_ATLAS = {
         }
       },
       "render": {
-        "file": "images/i2rt_push10.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_push10.webp?v=184b80646a",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 46000, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Push10 reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -1970,10 +1990,11 @@ window.AXIS_ATLAS = {
         }
       },
       "render": {
-        "file": "images/i2rt_track10.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_track10.webp?v=7c30cf702f",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Track10 reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -2054,10 +2075,11 @@ window.AXIS_ATLAS = {
         ]
       },
       "render": {
-        "file": "images/i2rt_handover_butter.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_handover_butter.webp?v=dfd1ea23e7",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 44000, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Butter handover reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -2223,10 +2245,11 @@ window.AXIS_ATLAS = {
         }
       },
       "render": {
-        "file": "images/i2rt_blind_assembly.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_blind_assembly.webp?v=70c9077ce0",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Blind assembly reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -2316,10 +2339,11 @@ window.AXIS_ATLAS = {
         ]
       },
       "render": {
-        "file": "images/i2rt_base.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_base.webp?v=8b533dc376",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "Dual-arm base reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",
@@ -2425,10 +2449,11 @@ window.AXIS_ATLAS = {
         ]
       },
       "render": {
-        "file": "images/i2rt_example.webp",
-        "caption": "RTX rendering of a seeded simulator reset. The physically authored I2RT link primitives are displayed in slate.",
+        "file": "images/i2rt_example.webp?v=3ef64e2f84",
+        "caption": "Simulator reset in the shared I2RT workspace, viewed from the standard atlas camera.",
         "kind": "Simulator reset",
-        "source": "Reset-only Isaac capture on axis, seed 42, env 0"
+        "source": "Isaac simulator, reset seed 42000, slot 0, Axis revision 6d4c7de70b55.",
+        "alt": "TCP reach reset in the shared I2RT workspace"
       },
       "taskRevision": "f97139a7",
       "embodimentId": "i2rt_yam",

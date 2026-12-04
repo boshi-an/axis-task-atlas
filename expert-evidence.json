@@ -4,7 +4,7 @@
     "source_commit": "652a826",
     "rsl_evaluator_commit": "841de71",
     "rigid_object_evaluator_commit": "1b67ca6",
-    "franka_control_commit": "28f6592f02cf147229bfc132967294e7d298bab9"
+    "franka_control_commit": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
   },
   "scores": [
     {
@@ -75,20 +75,20 @@
       "task": "franka1000",
       "policy": "franka1000",
       "group": "primary",
-      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
+      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
       "training_embodiment": "franka_panda",
       "evaluation_embodiment": "franka_panda",
       "checkpoint_sha256": {
         "actor.pt": "71b5ecdb2613564bd60a6986bb9fb0f9a3d5c91cba34801f15443e5b1ee91b00"
       },
-      "successes": 906,
+      "successes": 986,
       "attempts": 1000,
       "evidence": [
         {
           "receipt": "franka1000",
-          "successes": 906,
-          "attempts": 1000,
-          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
+          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
+          "successes": 986,
+          "attempts": 1000
         }
       ]
     },
@@ -459,20 +459,20 @@
       "task": "panda_grasp1000",
       "policy": "panda_grasp1000",
       "group": "primary",
-      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
+      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
       "training_embodiment": "franka_panda",
       "evaluation_embodiment": "franka_panda",
       "checkpoint_sha256": {
         "actor.pt": "71b5ecdb2613564bd60a6986bb9fb0f9a3d5c91cba34801f15443e5b1ee91b00"
       },
-      "successes": 903,
+      "successes": 987,
       "attempts": 1000,
       "evidence": [
         {
           "receipt": "panda_grasp1000",
-          "successes": 903,
-          "attempts": 1000,
-          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
+          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
+          "successes": 987,
+          "attempts": 1000
         }
       ]
     },
@@ -1142,10 +1142,10 @@
       "protocol": "1000 CPU-generated sealed continuous home layouts from the original source and target distributions, seed 20261119; every layout once; deterministic directional actor; complete handover success."
     },
     "franka1000": {
-      "path": "/localdisk/boshi/project/axis-omnireset/runs/franka30-20261204/validated/franka1000/result.json",
-      "sha256": "2ddbfe12dec23d4693a2329efcd992c43f21e45703c7efac42c455feee563745",
+      "path": "/localdisk/boshi/project/axis-omnireset/runs/franka20-20261204/franka1000/result.json",
+      "sha256": "2307430dc02e3e14d7bc8f4d522faec9c1dd22a9711ce99a4e7f41e8e185e99f",
       "expected": 1000,
-      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
+      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
     },
     "shared-blind_assembly": {
       "path": "/localdisk/boshi/project/axis-omnireset/runs/full-expert-evaluation-20261119/results/shared-blind_assembly/result.json",
@@ -1418,10 +1418,10 @@
       "protocol": "Complete delivered shared-tabletop fixed layout, repeated 1000 times. Original expert adapter and shared I2RT 30 Hz / five 150 Hz steps. Fixed-layout repeatability, not 1000 distinct geometry samples."
     },
     "panda_grasp1000": {
-      "path": "/localdisk/boshi/project/axis-omnireset/runs/franka30-20261204/validated/panda_grasp1000/result.json",
-      "sha256": "f47b71a9b4893bc68bd52c8fbe19488a64274e88445cb14582bf2b0a42a4c4a7",
+      "path": "/localdisk/boshi/project/axis-omnireset/runs/franka20-20261204/panda_grasp1000/result.json",
+      "sha256": "010fc94cab14f3d4d274caa8db33e31009e68628925ec128e69a701f258dce56",
       "expected": 1000,
-      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
+      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
     },
     "pick100-bank0": {
       "path": "/localdisk/boshi/project/axis-omnireset/runs/full-expert-evaluation-20261119/results/pick100-bank0/result.json",

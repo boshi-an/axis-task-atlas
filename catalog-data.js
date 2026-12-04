@@ -178,7 +178,7 @@ window.AXIS_ATLAS = {
       "action": "A measured-hand Cartesian increment (3 translation, 3 rotation) and a gripper command. The guarded gripper executes through the native controller. Translation scale 0.025 m; rotation scale 0.0833 rad.",
       "obsDim": 105,
       "obs": "Arm and finger proprioception, hand and scene-object poses, relative goal geometry, articulation state, and previous command.",
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "aliases": [
         "panda_task5033"
       ],
@@ -191,7 +191,7 @@ window.AXIS_ATLAS = {
       ],
       "expert": {
         "runnable": false,
-        "availability": "Awaiting full evaluation at 30 Hz",
+        "availability": "Awaiting full evaluation at 20 Hz",
         "name": "5033",
         "sources": []
       },
@@ -228,14 +228,14 @@ window.AXIS_ATLAS = {
         "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
         "alt": "Chess-piece placement reset in the shared Franka workspace"
       },
-      "taskRevision": "28f6592f",
+      "taskRevision": "74e4b340",
       "embodimentId": "franka_panda",
       "start": "Native Franka reset bank with qualified chess starts.",
       "successCondition": "Lift the piece 5 cm with bilateral contact. Move it at least 15 mm horizontally, then open the gripper and leave it supported in the goal region relative to the figurine.",
       "i2rtVariants": [
         "i2rt_task5033"
       ],
-      "sourceExpertLabel": "Awaiting 30 Hz evaluation"
+      "sourceExpertLabel": "Awaiting 20 Hz evaluation"
     },
     {
       "id": "10717",
@@ -420,7 +420,7 @@ window.AXIS_ATLAS = {
       "action": "Three hand translation commands, three rotation commands and a binary gripper command through the SysID controller.",
       "obsDim": 981,
       "obs": "Robot joints and hand state, object pose and twist, a 768-value object shape descriptor, surface queries, finger forces, table support, milestone history, and controller state.",
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "aliases": [],
       "schemaNote": "Uses the delivered fixed-home configuration and native admission retry.",
       "sources": [
@@ -451,14 +451,14 @@ window.AXIS_ATLAS = {
         "availability": "Evaluated",
         "evaluation": {
           "taskId": "panda_grasp1000",
-          "revision": "28f6592f",
+          "revision": "74e4b340",
           "obsDim": 981,
           "actionDim": 7,
           "trainingEmbodiment": "franka_panda",
           "evaluationEmbodiment": "franka_panda",
-          "successes": 903,
+          "successes": 987,
           "attempts": 1000,
-          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
+          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
         }
       },
       "refs": {
@@ -484,7 +484,7 @@ window.AXIS_ATLAS = {
         "source": "Isaac simulator, reset seed 74510, slot 1, Axis revision 6d4c7de70b55.",
         "alt": "Grasp1000 reset in the shared Franka workspace"
       },
-      "taskRevision": "28f6592f",
+      "taskRevision": "74e4b340",
       "embodimentId": "franka_panda",
       "start": "Fixed Franka home, sampled object pose in the 1,000-slot grasp population.",
       "successCondition": "Hold the object with both fingertips and maintain 5 cm of bottom clearance above the table for nine controls."
@@ -627,7 +627,7 @@ window.AXIS_ATLAS = {
       "action": "Six normalized Cartesian arm commands. The source STOP executor controls the gripper and exposes which rows can accept an arm action.",
       "obsDim": 122,
       "obs": "Original teacher state with both blocks, hand and joint state, task context, contacts and native controller history.",
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "aliases": [
         "wood_stack_second"
       ],
@@ -644,7 +644,7 @@ window.AXIS_ATLAS = {
       ],
       "expert": {
         "runnable": false,
-        "availability": "Awaiting full evaluation at 30 Hz",
+        "availability": "Awaiting full evaluation at 20 Hz",
         "name": "panda_wood_stack_second frozen policy",
         "sources": []
       },
@@ -681,14 +681,14 @@ window.AXIS_ATLAS = {
         "source": "Isaac simulator, reset seed 70120, slot 0, Axis revision 6d4c7de70b55.",
         "alt": "Stack the second block reset in the shared Franka workspace"
       },
-      "taskRevision": "28f6592f",
+      "taskRevision": "74e4b340",
       "embodimentId": "franka_fr3v2",
       "start": "Role-specific physical reset bank. Start with the second cube held and the base supported.",
       "successCondition": "Release on the base and withdraw. Maintain ≤3 mm center offset, ≥80% overlap and a stable tower for 1 s.",
       "i2rtVariants": [
         "i2rt_wood_stack_second"
       ],
-      "sourceExpertLabel": "Awaiting 30 Hz evaluation"
+      "sourceExpertLabel": "Awaiting 20 Hz evaluation"
     },
     {
       "id": "franka1000",
@@ -701,7 +701,7 @@ window.AXIS_ATLAS = {
       "action": "Three hand translation commands, three rotation commands and a binary gripper command through the SysID controller.",
       "obsDim": 981,
       "obs": "Robot joints and hand state, object pose and twist, a 768-value object shape descriptor, surface queries, finger forces, table support, milestone history, and controller state.",
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "aliases": [],
       "schemaNote": "981 is the released profile. The configurable training entry can append 77 queued-reference controller features.",
       "sources": [
@@ -721,14 +721,14 @@ window.AXIS_ATLAS = {
         "sources": [],
         "evaluation": {
           "taskId": "franka1000",
-          "revision": "28f6592f",
+          "revision": "74e4b340",
           "obsDim": 981,
           "actionDim": 7,
           "trainingEmbodiment": "franka_panda",
           "evaluationEmbodiment": "franka_panda",
-          "successes": 906,
+          "successes": 986,
           "attempts": 1000,
-          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
+          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
         },
         "recipe": "Frozen FlashSAC actor with BPS object features. Evaluated using the default Franka quintic planner and task gripper."
       },
@@ -755,7 +755,7 @@ window.AXIS_ATLAS = {
         "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
         "alt": "Grasp1000 training environment reset in the shared Franka workspace"
       },
-      "taskRevision": "28f6592f",
+      "taskRevision": "74e4b340",
       "embodimentId": "franka_panda",
       "start": "Fixed Franka home, sampled object pose in the 1,000-slot grasp population.",
       "successCondition": "Hold the object with both fingertips and maintain 5 cm of bottom clearance above the table for nine controls.",
@@ -774,7 +774,7 @@ window.AXIS_ATLAS = {
       "action": "Six normalized Cartesian arm commands. The source STOP executor controls the gripper and exposes which rows can accept an arm action.",
       "obsDim": 122,
       "obs": "Original teacher state with both blocks, hand and joint state, task context, contacts and native controller history.",
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "aliases": [
         "wood_pick"
       ],
@@ -791,7 +791,7 @@ window.AXIS_ATLAS = {
       ],
       "expert": {
         "runnable": false,
-        "availability": "Awaiting full evaluation at 30 Hz",
+        "availability": "Awaiting full evaluation at 20 Hz",
         "name": "panda_wood_pick frozen policy",
         "sources": []
       },
@@ -828,14 +828,14 @@ window.AXIS_ATLAS = {
         "source": "Isaac simulator, reset seed 70080, slot 0, Axis revision 6d4c7de70b55.",
         "alt": "Wood block pick reset in the shared Franka workspace"
       },
-      "taskRevision": "28f6592f",
+      "taskRevision": "74e4b340",
       "embodimentId": "franka_fr3v2",
       "start": "Role-specific physical reset bank. Designated 20 mm cube unheld.",
       "successCondition": "Acquire it with bilateral contact and maintain ≥30 mm bottom clearance for 0.30 s.",
       "i2rtVariants": [
         "i2rt_wood_pick"
       ],
-      "sourceExpertLabel": "Awaiting 30 Hz evaluation"
+      "sourceExpertLabel": "Awaiting 20 Hz evaluation"
     },
     {
       "id": "i2rt_wood_pick",
@@ -903,7 +903,7 @@ window.AXIS_ATLAS = {
       "action": "Six normalized Cartesian arm commands. The source STOP executor controls the gripper and exposes which rows can accept an arm action.",
       "obsDim": 122,
       "obs": "Original teacher state with both blocks, hand and joint state, task context, contacts and native controller history.",
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "aliases": [
         "wood_place_base"
       ],
@@ -920,7 +920,7 @@ window.AXIS_ATLAS = {
       ],
       "expert": {
         "runnable": false,
-        "availability": "Awaiting full evaluation at 30 Hz",
+        "availability": "Awaiting full evaluation at 20 Hz",
         "name": "panda_wood_place_base frozen policy",
         "sources": []
       },
@@ -957,14 +957,14 @@ window.AXIS_ATLAS = {
         "source": "Isaac simulator, reset seed 70100, slot 0, Axis revision 6d4c7de70b55.",
         "alt": "Place the base block reset in the shared Franka workspace"
       },
-      "taskRevision": "28f6592f",
+      "taskRevision": "74e4b340",
       "embodimentId": "franka_fr3v2",
       "start": "Role-specific physical reset bank. Start with the base cube held.",
       "successCondition": "Release at the tower target and withdraw. Keep the upright supported cube within 5 mm of target for 0.50 s.",
       "i2rtVariants": [
         "i2rt_wood_place_base"
       ],
-      "sourceExpertLabel": "Awaiting 30 Hz evaluation"
+      "sourceExpertLabel": "Awaiting 20 Hz evaluation"
     },
     {
       "id": "i2rt_wood_place_base",
@@ -1032,7 +1032,7 @@ window.AXIS_ATLAS = {
       "action": "A measured-hand Cartesian increment (3 translation, 3 rotation) and a gripper command. The guarded gripper executes through the native controller. Translation scale 0.025 m; rotation scale 0.0833 rad.",
       "obsDim": 116,
       "obs": "Arm, finger and hand state, the four tracked scene objects, relative task geometry and the previous command.",
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "aliases": [
         "panda_task5716"
       ],
@@ -1045,7 +1045,7 @@ window.AXIS_ATLAS = {
       ],
       "expert": {
         "runnable": false,
-        "availability": "Awaiting full evaluation at 30 Hz",
+        "availability": "Awaiting full evaluation at 20 Hz",
         "name": "5716",
         "sources": []
       },
@@ -1082,14 +1082,14 @@ window.AXIS_ATLAS = {
         "source": "Isaac simulator, reset seed 42, slot 0, Axis revision 6d4c7de70b55.",
         "alt": "Apple to basket reset in the shared Franka workspace"
       },
-      "taskRevision": "28f6592f",
+      "taskRevision": "74e4b340",
       "embodimentId": "franka_panda",
       "start": "Native V48 apple scenes with physically admitted placement or curriculum starts.",
       "successCondition": "Move the apple at least 18 mm horizontally into the basket’s local goal region. The basket must be within 30° of upright, the fingers open, and the apple in contact with the basket.",
       "i2rtVariants": [
         "i2rt_task5716"
       ],
-      "sourceExpertLabel": "Awaiting 30 Hz evaluation"
+      "sourceExpertLabel": "Awaiting 20 Hz evaluation"
     },
     {
       "id": "i2rt_task5716",
@@ -2506,7 +2506,7 @@ window.AXIS_ATLAS = {
       "obsDim": 984,
       "action": "Six Cartesian tool increments with the gripper open.",
       "obs": "Ordered state and object geometry features used by the frozen policy.",
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "aliases": [],
       "sources": [],
       "schemaNote": "",
@@ -2514,7 +2514,7 @@ window.AXIS_ATLAS = {
         "runnable": false,
         "name": "Push5000 frozen policy",
         "sources": [],
-        "availability": "Awaiting full evaluation at 30 Hz"
+        "availability": "Awaiting full evaluation at 20 Hz"
       },
       "refs": {
         "count": null,
@@ -2527,11 +2527,11 @@ window.AXIS_ATLAS = {
         "alt": "Franka Push5000 training curve",
         "caption": "Training progress recorded by the task authors. The axis results use separate frozen evaluations."
       },
-      "taskRevision": "28f6592f",
+      "taskRevision": "74e4b340",
       "embodimentId": "franka_panda",
       "start": "Open gripper, one prepared object and a sampled reachable tabletop start and XY goal. The audited recipe instantiated 5,000 slots.",
       "successCondition": "Make contact for two controls, pass the progress milestones, and leave the object supported within 20 mm of the goal at ≤20 mm/s XY speed for four controls.",
-      "sourceExpertLabel": "Awaiting 30 Hz evaluation"
+      "sourceExpertLabel": "Awaiting 20 Hz evaluation"
     },
     {
       "id": "fr3v2_jf_pick",
@@ -2540,21 +2540,21 @@ window.AXIS_ATLAS = {
       "robot": "Franka FR3v2",
       "embodimentId": "franka_fr3v2",
       "profile": "Native JF",
-      "description": "From the Pick-entry baseline, lift the target center of mass at least 3 cm. Both fingertips must each exert more than 0.001 N and every other measured contact must stay at or below 0.001 N for 48 consecutive physics ticks (0.32 s at 150 Hz).",
+      "description": "From the Pick-entry baseline, lift the target center of mass at least 3 cm. Both fingertips must each exert more than 0.001 N and every other measured contact must stay at or below 0.001 N for 48 consecutive physics ticks (0.4 s at 120 Hz).",
       "start": "From randomized object, basket and clutter poses, the arm starts open at home. A global-depth planner brings it to the local Pick entry.",
-      "successCondition": "From the Pick-entry baseline, lift the target center of mass at least 3 cm. Both fingertips must each exert more than 0.001 N and every other measured contact must stay at or below 0.001 N for 48 consecutive physics ticks (0.32 s at 150 Hz).",
+      "successCondition": "From the Pick-entry baseline, lift the target center of mass at least 3 cm. Both fingertips must each exert more than 0.001 N and every other measured contact must stay at or below 0.001 N for 48 consecutive physics ticks (0.4 s at 120 Hz).",
       "aliases": [],
       "actionDim": 7,
       "obsDim": 1033,
       "action": "Three incremental translations, three incremental rotations and one continuous jaw command for one arm.",
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "obs": "State-teacher observations. 26 proprioceptive values and three 84 × 84 wrist channels (current depth, initial depth and initial target mask). The mask identifies the object for Pick and the container for Place.",
       "schemaNote": "Five released grocery policies cover butter, orange juice, chocolate pudding, barbecue sauce and tomato sauce with a wicker basket. The source also has a marker and box configuration (6703) with no retained expert.",
-      "taskRevision": "28f6592f",
+      "taskRevision": "74e4b340",
       "sources": [],
       "expert": {
         "name": "pick_student",
-        "availability": "Awaiting full evaluation at 30 Hz",
+        "availability": "Awaiting full evaluation at 20 Hz",
         "runnable": false,
         "sources": []
       },
@@ -2572,7 +2572,7 @@ window.AXIS_ATLAS = {
       "i2rtVariants": [
         "i2rt_jf_pick"
       ],
-      "sourceExpertLabel": "Awaiting 30 Hz evaluation"
+      "sourceExpertLabel": "Awaiting 20 Hz evaluation"
     },
     {
       "id": "fr3v2_jf_place",
@@ -2588,14 +2588,14 @@ window.AXIS_ATLAS = {
       "actionDim": 7,
       "obsDim": 107,
       "action": "Three incremental translations, three incremental rotations and one continuous jaw command for one arm.",
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "obs": "State-teacher observations. 26 proprioceptive values and three 84 × 84 wrist channels (current depth, initial depth and initial target mask). The mask identifies the object for Pick and the container for Place.",
       "schemaNote": "Five released grocery policies cover butter, orange juice, chocolate pudding, barbecue sauce and tomato sauce with a wicker basket. The source also has a marker and box configuration (6703) with no retained expert.",
-      "taskRevision": "28f6592f",
+      "taskRevision": "74e4b340",
       "sources": [],
       "expert": {
         "name": "Object-specific state teachers",
-        "availability": "Awaiting full evaluation at 30 Hz",
+        "availability": "Awaiting full evaluation at 20 Hz",
         "runnable": false,
         "sources": []
       },
@@ -2613,7 +2613,7 @@ window.AXIS_ATLAS = {
       "i2rtVariants": [
         "i2rt_jf_place"
       ],
-      "sourceExpertLabel": "Awaiting 30 Hz evaluation"
+      "sourceExpertLabel": "Awaiting 20 Hz evaluation"
     },
     {
       "id": "fr3v2_jf_pick_place",
@@ -2629,14 +2629,14 @@ window.AXIS_ATLAS = {
       "actionDim": 7,
       "obsDim": "Pick 1,033 / Place 107",
       "action": "Three incremental translations, three incremental rotations and one continuous jaw command for one arm.",
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "obs": "State-teacher observations. 26 proprioceptive values and three 84 × 84 wrist channels (current depth, initial depth and initial target mask). The mask identifies the object for Pick and the container for Place.",
       "schemaNote": "Five released grocery policies cover butter, orange juice, chocolate pudding, barbecue sauce and tomato sauce with a wicker basket. The source also has a marker and box configuration (6703) with no retained expert.",
-      "taskRevision": "28f6592f",
+      "taskRevision": "74e4b340",
       "sources": [],
       "expert": {
         "name": "Object-specific state teachers",
-        "availability": "Awaiting full evaluation at 30 Hz",
+        "availability": "Awaiting full evaluation at 20 Hz",
         "runnable": false,
         "sources": []
       },
@@ -2651,7 +2651,7 @@ window.AXIS_ATLAS = {
         "alt": "Franka FR3v2 in the original JF place scene",
         "caption": "Frame from the original FR3v2 place simulator recording, object 6671."
       },
-      "sourceExpertLabel": "Awaiting 30 Hz evaluation"
+      "sourceExpertLabel": "Awaiting 20 Hz evaluation"
     }
   ],
   "bestExperts": {

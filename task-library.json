@@ -71,7 +71,7 @@
       "success": "Lift the piece 5 cm with bilateral contact. Move it at least 15 mm horizontally, then open the gripper and leave it supported in the goal region relative to the figurine.",
       "observation_dim": 105,
       "action_dim": 7,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "5033",
       "resources": {
         "assets": [
@@ -91,7 +91,7 @@
         ]
       },
       "by_task": "by-task/5033",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "scores": [],
       "aliases": [
         "panda_task5033"
@@ -101,7 +101,7 @@
       "i2rt_variants": [
         "i2rt_task5033"
       ],
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "panda_task5033",
@@ -111,7 +111,7 @@
       "success": "Lift the piece 5 cm with bilateral contact. Move it at least 15 mm horizontally, then open the gripper and leave it supported in the goal region relative to the figurine.",
       "observation_dim": 105,
       "action_dim": 7,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "5033",
       "resources": {
         "assets": [
@@ -131,12 +131,12 @@
         ]
       },
       "by_task": "by-task/panda_task5033",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "scores": [],
       "aliases": [],
       "embodiment_id": "franka_panda",
       "runtime": "OmniReset",
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "5716",
@@ -146,7 +146,7 @@
       "success": "Move the apple at least 18 mm horizontally into the basket’s local goal region. The basket must be within 30° of upright, the fingers open, and the apple in contact with the basket.",
       "observation_dim": 116,
       "action_dim": 7,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "5716",
       "resources": {
         "assets": [
@@ -163,7 +163,7 @@
         ]
       },
       "by_task": "by-task/5716",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "scores": [],
       "aliases": [
         "panda_task5716"
@@ -173,7 +173,7 @@
       "i2rt_variants": [
         "i2rt_task5716"
       ],
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "panda_task5716",
@@ -183,7 +183,7 @@
       "success": "Move the apple at least 18 mm horizontally into the basket’s local goal region. The basket must be within 30° of upright, the fingers open, and the apple in contact with the basket.",
       "observation_dim": 116,
       "action_dim": 7,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "5716",
       "resources": {
         "assets": [
@@ -200,12 +200,12 @@
         ]
       },
       "by_task": "by-task/panda_task5716",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "scores": [],
       "aliases": [],
       "embodiment_id": "franka_panda",
       "runtime": "OmniReset",
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "franka1000",
@@ -215,7 +215,7 @@
       "success": "Hold the object with both fingertips and maintain 5 cm of bottom clearance above the table for nine controls.",
       "observation_dim": 981,
       "action_dim": 7,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "franka1000",
       "resources": {
         "assets": [
@@ -241,7 +241,7 @@
       "i2rt_variants": [
         "i2rt_grasp1000"
       ],
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "panda_grasp1000",
@@ -251,7 +251,7 @@
       "success": "Hold the object with both fingertips and maintain 5 cm of bottom clearance above the table for nine controls.",
       "observation_dim": 981,
       "action_dim": 7,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "panda_grasp1000",
       "resources": {
         "assets": [
@@ -274,7 +274,7 @@
       "aliases": [],
       "embodiment_id": "franka_panda",
       "runtime": "OmniReset",
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "franka_push5000",
@@ -284,7 +284,7 @@
       "success": "Make contact for two controls, pass the progress milestones, and leave the object supported within 20 mm of the goal at ≤20 mm/s XY speed for four controls.",
       "observation_dim": 984,
       "action_dim": 6,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "franka_push5000",
       "resources": {
         "assets": [
@@ -303,12 +303,12 @@
         ]
       },
       "by_task": "by-task/franka_push5000",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "scores": [],
       "aliases": [],
       "embodiment_id": "franka_panda",
       "runtime": "OmniReset",
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "panda_wood_pick",
@@ -318,7 +318,7 @@
       "success": "Acquire it with bilateral contact and maintain ≥30 mm bottom clearance for 0.30 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "panda_wood_pick",
       "resources": {
         "assets": [
@@ -336,7 +336,7 @@
         ]
       },
       "by_task": "by-task/panda_wood_pick",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "scores": [],
       "aliases": [
         "wood_pick"
@@ -346,7 +346,7 @@
       "i2rt_variants": [
         "i2rt_wood_pick"
       ],
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "wood_pick",
@@ -356,7 +356,7 @@
       "success": "Acquire it with bilateral contact and maintain ≥30 mm bottom clearance for 0.30 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "panda_wood_pick",
       "resources": {
         "assets": [
@@ -374,12 +374,12 @@
         ]
       },
       "by_task": "by-task/wood_pick",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "scores": [],
       "aliases": [],
       "embodiment_id": "franka_fr3v2",
       "runtime": "OmniReset",
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "panda_wood_place_base",
@@ -389,7 +389,7 @@
       "success": "Release at the tower target and withdraw. Keep the upright supported cube within 5 mm of target for 0.50 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "panda_wood_place_base",
       "resources": {
         "assets": [
@@ -407,7 +407,7 @@
         ]
       },
       "by_task": "by-task/panda_wood_place_base",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "scores": [],
       "aliases": [
         "wood_place_base"
@@ -417,7 +417,7 @@
       "i2rt_variants": [
         "i2rt_wood_place_base"
       ],
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "wood_place_base",
@@ -427,7 +427,7 @@
       "success": "Release at the tower target and withdraw. Keep the upright supported cube within 5 mm of target for 0.50 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "panda_wood_place_base",
       "resources": {
         "assets": [
@@ -445,12 +445,12 @@
         ]
       },
       "by_task": "by-task/wood_place_base",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "scores": [],
       "aliases": [],
       "embodiment_id": "franka_fr3v2",
       "runtime": "OmniReset",
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "panda_wood_stack_second",
@@ -460,7 +460,7 @@
       "success": "Release on the base and withdraw. Maintain ≤3 mm center offset, ≥80% overlap and a stable tower for 1 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "panda_wood_stack_second",
       "resources": {
         "assets": [
@@ -478,7 +478,7 @@
         ]
       },
       "by_task": "by-task/panda_wood_stack_second",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "scores": [],
       "aliases": [
         "wood_stack_second"
@@ -488,7 +488,7 @@
       "i2rt_variants": [
         "i2rt_wood_stack_second"
       ],
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "wood_stack_second",
@@ -498,7 +498,7 @@
       "success": "Release on the base and withdraw. Maintain ≤3 mm center offset, ≥80% overlap and a stable tower for 1 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "canonical_id": "panda_wood_stack_second",
       "resources": {
         "assets": [
@@ -516,12 +516,12 @@
         ]
       },
       "by_task": "by-task/wood_stack_second",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "scores": [],
       "aliases": [],
       "embodiment_id": "franka_fr3v2",
       "runtime": "OmniReset",
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "i2rt_base",
@@ -2093,14 +2093,14 @@
       "task": "JF object pick",
       "embodiment": "Franka FR3v2",
       "start": "From randomized object, basket and clutter poses, the arm starts open at home. A global-depth planner brings it to the local Pick entry.",
-      "success": "From the Pick-entry baseline, lift the target center of mass at least 3 cm. Both fingertips must each exert more than 0.001 N and every other measured contact must stay at or below 0.001 N for 48 consecutive physics ticks (0.32 s at 150 Hz).",
+      "success": "From the Pick-entry baseline, lift the target center of mass at least 3 cm. Both fingertips must each exert more than 0.001 N and every other measured contact must stay at or below 0.001 N for 48 consecutive physics ticks (0.4 s at 120 Hz).",
       "observation_dim": 1033,
       "observation_detail": "26 proprioceptive values and three 84 × 84 wrist channels (current depth, initial depth and initial target mask). The mask identifies the object for Pick and the container for Place.",
       "variants": "Five released grocery policies cover butter, orange juice, chocolate pudding, barbecue sauce and tomato sauce with a wicker basket. The source also has a marker and box configuration (6703) with no retained expert.",
       "action_dim": 7,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "entrypoint": "Source simulator on axis2 via evaluate_jf.py fr3v2_jf_pick",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "resources": {
         "assets": [
           "central/store/jf-source/my_manipgen/runs/six_task_sysid_20261028",
@@ -2124,7 +2124,7 @@
       "i2rt_variants": [
         "i2rt_jf_pick"
       ],
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "fr3v2_jf_place",
@@ -2137,9 +2137,9 @@
       "observation_detail": "26 proprioceptive values and three 84 × 84 wrist channels (current depth, initial depth and initial target mask). The mask identifies the object for Pick and the container for Place.",
       "variants": "Five released grocery policies cover butter, orange juice, chocolate pudding, barbecue sauce and tomato sauce with a wicker basket. The source also has a marker and box configuration (6703) with no retained expert.",
       "action_dim": 7,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "entrypoint": "Source simulator on axis2 via evaluate_jf.py fr3v2_jf_place",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "resources": {
         "assets": [
           "central/store/jf-source/my_manipgen/runs/six_task_sysid_20261028",
@@ -2163,7 +2163,7 @@
       "i2rt_variants": [
         "i2rt_jf_place"
       ],
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "fr3v2_jf_pick_place",
@@ -2176,9 +2176,9 @@
       "observation_detail": "26 proprioceptive values and three 84 × 84 wrist channels (current depth, initial depth and initial target mask). The mask identifies the object for Pick and the container for Place.",
       "variants": "Five released grocery policies cover butter, orange juice, chocolate pudding, barbecue sauce and tomato sauce with a wicker basket. The source also has a marker and box configuration (6703) with no retained expert.",
       "action_dim": 7,
-      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
       "entrypoint": "Source simulator on axis2 via evaluate_jf.py fr3v2_jf_pick_place",
-      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "expert_status": "Awaiting full evaluation at 20 Hz",
       "resources": {
         "assets": [
           "central/store/jf-source/my_manipgen/runs/six_task_sysid_20261028",
@@ -2201,7 +2201,7 @@
       "scores": [],
       "embodiment_id": "franka_fr3v2",
       "runtime": "JF source simulator",
-      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+      "control_revision": "74e4b3401aa88aec2d5e7b8a76e54e00f3f08879"
     },
     {
       "id": "i2rt_assembly5000",
@@ -2302,20 +2302,20 @@
       "task": "franka1000",
       "policy": "franka1000",
       "group": "primary",
-      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
+      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
       "training_embodiment": "franka_panda",
       "evaluation_embodiment": "franka_panda",
       "checkpoint_sha256": {
         "actor.pt": "71b5ecdb2613564bd60a6986bb9fb0f9a3d5c91cba34801f15443e5b1ee91b00"
       },
-      "successes": 906,
+      "successes": 986,
       "attempts": 1000,
       "evidence": [
         {
           "receipt": "franka1000",
-          "successes": 906,
-          "attempts": 1000,
-          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
+          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
+          "successes": 986,
+          "attempts": 1000
         }
       ]
     },
@@ -2686,20 +2686,20 @@
       "task": "panda_grasp1000",
       "policy": "panda_grasp1000",
       "group": "primary",
-      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
+      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
       "training_embodiment": "franka_panda",
       "evaluation_embodiment": "franka_panda",
       "checkpoint_sha256": {
         "actor.pt": "71b5ecdb2613564bd60a6986bb9fb0f9a3d5c91cba34801f15443e5b1ee91b00"
       },
-      "successes": 903,
+      "successes": 987,
       "attempts": 1000,
       "evidence": [
         {
           "receipt": "panda_grasp1000",
-          "successes": 903,
-          "attempts": 1000,
-          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
+          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm at 20 Hz with six 120 Hz physics steps, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
+          "successes": 987,
+          "attempts": 1000
         }
       ]
     },

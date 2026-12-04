@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-11-23",
+  "as_of": "2026-12-04",
   "host": "axis",
   "root": "/localdisk/artifacts_shared/axis-omnireset/task-library/v1",
   "source_revision": "f97139a7c2336afb3ac803beb3bc81550e090469",
   "coverage": {
-    "registry_ids": 44,
-    "implementations": 39,
+    "registry_ids": 45,
+    "implementations": 40,
     "native_source_tasks": [
       "fr3v2_jf_pick",
       "fr3v2_jf_place",
       "fr3v2_jf_pick_place"
     ],
-    "catalog_ids": 47,
+    "catalog_ids": 48,
     "aliases": {
       "panda_task5033": "5033",
       "panda_task5716": "5716",
@@ -71,7 +71,7 @@
       "success": "Lift the piece 5 cm with bilateral contact. Move it at least 15 mm horizontally, then open the gripper and leave it supported in the goal region relative to the figurine.",
       "observation_dim": 105,
       "action_dim": 7,
-      "clock": "24 Hz control · 120 Hz physics · 5 substeps",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "5033",
       "resources": {
         "assets": [
@@ -91,10 +91,8 @@
         ]
       },
       "by_task": "by-task/5033",
-      "expert_status": "Frozen weights on axis",
-      "scores": [
-        0
-      ],
+      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "scores": [],
       "aliases": [
         "panda_task5033"
       ],
@@ -102,7 +100,8 @@
       "runtime": "OmniReset",
       "i2rt_variants": [
         "i2rt_task5033"
-      ]
+      ],
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "panda_task5033",
@@ -112,7 +111,7 @@
       "success": "Lift the piece 5 cm with bilateral contact. Move it at least 15 mm horizontally, then open the gripper and leave it supported in the goal region relative to the figurine.",
       "observation_dim": 105,
       "action_dim": 7,
-      "clock": "24 Hz control · 120 Hz physics · 5 substeps",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "5033",
       "resources": {
         "assets": [
@@ -132,13 +131,12 @@
         ]
       },
       "by_task": "by-task/panda_task5033",
-      "expert_status": "Frozen weights on axis",
-      "scores": [
-        0
-      ],
+      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "scores": [],
       "aliases": [],
       "embodiment_id": "franka_panda",
-      "runtime": "OmniReset"
+      "runtime": "OmniReset",
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "5716",
@@ -148,7 +146,7 @@
       "success": "Move the apple at least 18 mm horizontally into the basket’s local goal region. The basket must be within 30° of upright, the fingers open, and the apple in contact with the basket.",
       "observation_dim": 116,
       "action_dim": 7,
-      "clock": "24 Hz control · 120 Hz physics · 5 substeps",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "5716",
       "resources": {
         "assets": [
@@ -165,10 +163,8 @@
         ]
       },
       "by_task": "by-task/5716",
-      "expert_status": "Frozen weights on axis",
-      "scores": [
-        1
-      ],
+      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "scores": [],
       "aliases": [
         "panda_task5716"
       ],
@@ -176,7 +172,8 @@
       "runtime": "OmniReset",
       "i2rt_variants": [
         "i2rt_task5716"
-      ]
+      ],
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "panda_task5716",
@@ -186,7 +183,7 @@
       "success": "Move the apple at least 18 mm horizontally into the basket’s local goal region. The basket must be within 30° of upright, the fingers open, and the apple in contact with the basket.",
       "observation_dim": 116,
       "action_dim": 7,
-      "clock": "24 Hz control · 120 Hz physics · 5 substeps",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "5716",
       "resources": {
         "assets": [
@@ -203,13 +200,12 @@
         ]
       },
       "by_task": "by-task/panda_task5716",
-      "expert_status": "Frozen weights on axis",
-      "scores": [
-        1
-      ],
+      "expert_status": "Awaiting full evaluation at 30 Hz",
+      "scores": [],
       "aliases": [],
       "embodiment_id": "franka_panda",
-      "runtime": "OmniReset"
+      "runtime": "OmniReset",
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "franka1000",
@@ -219,7 +215,7 @@
       "success": "Hold the object with both fingertips and maintain 5 cm of bottom clearance above the table for nine controls.",
       "observation_dim": 981,
       "action_dim": 7,
-      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "franka1000",
       "resources": {
         "assets": [
@@ -235,16 +231,17 @@
         ]
       },
       "by_task": "by-task/franka1000",
-      "expert_status": "Frozen weights on axis",
+      "expert_status": "Verified with default planner and task gripper",
       "scores": [
-        5
+        3
       ],
       "aliases": [],
       "embodiment_id": "franka_panda",
       "runtime": "OmniReset",
       "i2rt_variants": [
         "i2rt_grasp1000"
-      ]
+      ],
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "panda_grasp1000",
@@ -254,7 +251,7 @@
       "success": "Hold the object with both fingertips and maintain 5 cm of bottom clearance above the table for nine controls.",
       "observation_dim": 981,
       "action_dim": 7,
-      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "panda_grasp1000",
       "resources": {
         "assets": [
@@ -270,13 +267,14 @@
         ]
       },
       "by_task": "by-task/panda_grasp1000",
-      "expert_status": "Frozen weights on axis",
+      "expert_status": "Verified with default planner and task gripper",
       "scores": [
-        12
+        10
       ],
       "aliases": [],
       "embodiment_id": "franka_panda",
-      "runtime": "OmniReset"
+      "runtime": "OmniReset",
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "franka_push5000",
@@ -286,7 +284,7 @@
       "success": "Make contact for two controls, pass the progress milestones, and leave the object supported within 20 mm of the goal at ≤20 mm/s XY speed for four controls.",
       "observation_dim": 984,
       "action_dim": 6,
-      "clock": "20 Hz control · 120 Hz physics · 6 substeps",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "franka_push5000",
       "resources": {
         "assets": [
@@ -305,11 +303,12 @@
         ]
       },
       "by_task": "by-task/franka_push5000",
-      "expert_status": "Frozen weights on axis",
+      "expert_status": "Awaiting full evaluation at 30 Hz",
       "scores": [],
       "aliases": [],
       "embodiment_id": "franka_panda",
-      "runtime": "OmniReset"
+      "runtime": "OmniReset",
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "panda_wood_pick",
@@ -319,7 +318,7 @@
       "success": "Acquire it with bilateral contact and maintain ≥30 mm bottom clearance for 0.30 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "Nominal 5 Hz decisions · 120 Hz physics · event-driven STOP intervals",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "panda_wood_pick",
       "resources": {
         "assets": [
@@ -337,7 +336,7 @@
         ]
       },
       "by_task": "by-task/panda_wood_pick",
-      "expert_status": "Frozen weights on axis",
+      "expert_status": "Awaiting full evaluation at 30 Hz",
       "scores": [],
       "aliases": [
         "wood_pick"
@@ -346,7 +345,8 @@
       "runtime": "OmniReset",
       "i2rt_variants": [
         "i2rt_wood_pick"
-      ]
+      ],
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "wood_pick",
@@ -356,7 +356,7 @@
       "success": "Acquire it with bilateral contact and maintain ≥30 mm bottom clearance for 0.30 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "Nominal 5 Hz decisions · 120 Hz physics · event-driven STOP intervals",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "panda_wood_pick",
       "resources": {
         "assets": [
@@ -374,11 +374,12 @@
         ]
       },
       "by_task": "by-task/wood_pick",
-      "expert_status": "Frozen weights on axis",
+      "expert_status": "Awaiting full evaluation at 30 Hz",
       "scores": [],
       "aliases": [],
       "embodiment_id": "franka_fr3v2",
-      "runtime": "OmniReset"
+      "runtime": "OmniReset",
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "panda_wood_place_base",
@@ -388,7 +389,7 @@
       "success": "Release at the tower target and withdraw. Keep the upright supported cube within 5 mm of target for 0.50 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "Nominal 5 Hz decisions · 120 Hz physics · event-driven STOP intervals",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "panda_wood_place_base",
       "resources": {
         "assets": [
@@ -406,7 +407,7 @@
         ]
       },
       "by_task": "by-task/panda_wood_place_base",
-      "expert_status": "Frozen weights on axis",
+      "expert_status": "Awaiting full evaluation at 30 Hz",
       "scores": [],
       "aliases": [
         "wood_place_base"
@@ -415,7 +416,8 @@
       "runtime": "OmniReset",
       "i2rt_variants": [
         "i2rt_wood_place_base"
-      ]
+      ],
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "wood_place_base",
@@ -425,7 +427,7 @@
       "success": "Release at the tower target and withdraw. Keep the upright supported cube within 5 mm of target for 0.50 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "Nominal 5 Hz decisions · 120 Hz physics · event-driven STOP intervals",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "panda_wood_place_base",
       "resources": {
         "assets": [
@@ -443,11 +445,12 @@
         ]
       },
       "by_task": "by-task/wood_place_base",
-      "expert_status": "Frozen weights on axis",
+      "expert_status": "Awaiting full evaluation at 30 Hz",
       "scores": [],
       "aliases": [],
       "embodiment_id": "franka_fr3v2",
-      "runtime": "OmniReset"
+      "runtime": "OmniReset",
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "panda_wood_stack_second",
@@ -457,7 +460,7 @@
       "success": "Release on the base and withdraw. Maintain ≤3 mm center offset, ≥80% overlap and a stable tower for 1 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "Nominal 5 Hz decisions · 120 Hz physics · event-driven STOP intervals",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "panda_wood_stack_second",
       "resources": {
         "assets": [
@@ -475,7 +478,7 @@
         ]
       },
       "by_task": "by-task/panda_wood_stack_second",
-      "expert_status": "Frozen weights on axis",
+      "expert_status": "Awaiting full evaluation at 30 Hz",
       "scores": [],
       "aliases": [
         "wood_stack_second"
@@ -484,7 +487,8 @@
       "runtime": "OmniReset",
       "i2rt_variants": [
         "i2rt_wood_stack_second"
-      ]
+      ],
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "wood_stack_second",
@@ -494,7 +498,7 @@
       "success": "Release on the base and withdraw. Maintain ≤3 mm center offset, ≥80% overlap and a stable tower for 1 s.",
       "observation_dim": 122,
       "action_dim": 6,
-      "clock": "Nominal 5 Hz decisions · 120 Hz physics · event-driven STOP intervals",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "canonical_id": "panda_wood_stack_second",
       "resources": {
         "assets": [
@@ -512,11 +516,12 @@
         ]
       },
       "by_task": "by-task/wood_stack_second",
-      "expert_status": "Frozen weights on axis",
+      "expert_status": "Awaiting full evaluation at 30 Hz",
       "scores": [],
       "aliases": [],
       "embodiment_id": "franka_fr3v2",
-      "runtime": "OmniReset"
+      "runtime": "OmniReset",
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "i2rt_base",
@@ -571,9 +576,9 @@
       "by_task": "by-task/i2rt_example",
       "expert_status": "Historical fixed-layout checkpoints",
       "scores": [
-        16,
-        17,
-        18
+        14,
+        15,
+        16
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -767,13 +772,13 @@
       "by_task": "by-task/i2rt_task10717",
       "expert_status": "Certified 30 Hz actor, normalization and inter-call home controller on axis. Native full-task results and atomic-skill results are provided with their evaluated conditions.",
       "scores": [
+        25,
+        26,
         27,
-        28,
-        29,
-        68,
-        69,
-        70,
-        71
+        30,
+        31,
+        32,
+        33
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -873,7 +878,7 @@
       "by_task": "by-task/i2rt_pick10",
       "expert_status": "Frozen weights on axis",
       "scores": [
-        8
+        6
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -979,15 +984,15 @@
       "by_task": "by-task/i2rt_push10",
       "expert_status": "Frozen weights on axis",
       "scores": [
-        10,
+        8,
+        17,
+        18,
         19,
         20,
         21,
         22,
         23,
-        24,
-        25,
-        26
+        24
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -1084,7 +1089,7 @@
       "by_task": "by-task/i2rt_track10",
       "expert_status": "Frozen weights on axis",
       "scores": [
-        11
+        9
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -1135,7 +1140,7 @@
       "by_task": "by-task/i2rt_handover_butter",
       "expert_status": "Frozen weights on axis",
       "scores": [
-        7
+        5
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -1317,7 +1322,7 @@
       "by_task": "by-task/i2rt_blind_assembly",
       "expert_status": "Frozen weights on axis",
       "scores": [
-        6
+        4
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -1367,8 +1372,8 @@
       "by_task": "by-task/i2rt_watch_place",
       "expert_status": "Frozen weights on axis",
       "scores": [
-        30,
-        31
+        28,
+        29
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -1617,7 +1622,7 @@
       "by_task": "by-task/pick100",
       "expert_status": "Frozen weights on axis",
       "scores": [
-        13
+        11
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -1738,9 +1743,9 @@
       "by_task": "by-task/handover_butter",
       "expert_status": "Frozen weights on axis",
       "scores": [
-        3,
-        4,
-        14
+        1,
+        2,
+        12
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -1794,7 +1799,7 @@
       "by_task": "by-task/blind_assembly",
       "expert_status": "Frozen weights on axis",
       "scores": [
-        2
+        0
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -2010,7 +2015,7 @@
       "by_task": "by-task/10724",
       "expert_status": "All five frozen actors from the retained v107 chain are on axis, including the v89 pair-placement SAC policy.",
       "scores": [
-        15
+        13
       ],
       "aliases": [],
       "embodiment_id": "dual_arx_x5",
@@ -2075,7 +2080,7 @@
       "by_task": "by-task/i2rt_pick5000",
       "expert_status": "Frozen weights on axis",
       "scores": [
-        9
+        7
       ],
       "aliases": [],
       "embodiment_id": "i2rt_yam",
@@ -2088,14 +2093,14 @@
       "task": "JF object pick",
       "embodiment": "Franka FR3v2",
       "start": "From randomized object, basket and clutter poses, the arm starts open at home. A global-depth planner brings it to the local Pick entry.",
-      "success": "From the Pick-entry baseline, lift the target center of mass at least 3 cm. Both fingertips must each exert more than 0.001 N and every other measured contact must stay at or below 0.001 N for 48 consecutive 120 Hz physics ticks (0.4 s).",
+      "success": "From the Pick-entry baseline, lift the target center of mass at least 3 cm. Both fingertips must each exert more than 0.001 N and every other measured contact must stay at or below 0.001 N for 48 consecutive physics ticks (0.32 s at 150 Hz).",
       "observation_dim": 1033,
       "observation_detail": "26 proprioceptive values and three 84 × 84 wrist channels (current depth, initial depth and initial target mask). The mask identifies the object for Pick and the container for Place.",
       "variants": "Five released grocery policies cover butter, orange juice, chocolate pudding, barbecue sauce and tomato sauce with a wicker basket. The source also has a marker and box configuration (6703) with no retained expert.",
       "action_dim": 7,
-      "clock": "5 Hz policy · 120 Hz physics · 24 substeps",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "entrypoint": "Source simulator on axis2 via evaluate_jf.py fr3v2_jf_pick",
-      "expert_status": "Five object-specific state teachers and one shared visual student.",
+      "expert_status": "Awaiting full evaluation at 30 Hz",
       "resources": {
         "assets": [
           "central/store/jf-source/my_manipgen/runs/six_task_sysid_20261028",
@@ -2113,25 +2118,13 @@
       },
       "aliases": [],
       "by_task": "by-task/fr3v2_jf_pick",
-      "scores": [
-        32,
-        33,
-        36,
-        38,
-        40,
-        42,
-        44,
-        45,
-        48,
-        50,
-        52,
-        54
-      ],
+      "scores": [],
       "embodiment_id": "franka_fr3v2",
       "runtime": "JF source simulator",
       "i2rt_variants": [
         "i2rt_jf_pick"
-      ]
+      ],
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "fr3v2_jf_place",
@@ -2144,9 +2137,9 @@
       "observation_detail": "26 proprioceptive values and three 84 × 84 wrist channels (current depth, initial depth and initial target mask). The mask identifies the object for Pick and the container for Place.",
       "variants": "Five released grocery policies cover butter, orange juice, chocolate pudding, barbecue sauce and tomato sauce with a wicker basket. The source also has a marker and box configuration (6703) with no retained expert.",
       "action_dim": 7,
-      "clock": "5 Hz policy · 120 Hz physics · 24 substeps",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "entrypoint": "Source simulator on axis2 via evaluate_jf.py fr3v2_jf_place",
-      "expert_status": "Five object-specific state teachers and one shared visual student.",
+      "expert_status": "Awaiting full evaluation at 30 Hz",
       "resources": {
         "assets": [
           "central/store/jf-source/my_manipgen/runs/six_task_sysid_20261028",
@@ -2164,25 +2157,13 @@
       },
       "aliases": [],
       "by_task": "by-task/fr3v2_jf_place",
-      "scores": [
-        56,
-        57,
-        58,
-        59,
-        60,
-        61,
-        62,
-        63,
-        64,
-        65,
-        66,
-        67
-      ],
+      "scores": [],
       "embodiment_id": "franka_fr3v2",
       "runtime": "JF source simulator",
       "i2rt_variants": [
         "i2rt_jf_place"
-      ]
+      ],
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
     },
     {
       "id": "fr3v2_jf_pick_place",
@@ -2195,9 +2176,9 @@
       "observation_detail": "26 proprioceptive values and three 84 × 84 wrist channels (current depth, initial depth and initial target mask). The mask identifies the object for Pick and the container for Place.",
       "variants": "Five released grocery policies cover butter, orange juice, chocolate pudding, barbecue sauce and tomato sauce with a wicker basket. The source also has a marker and box configuration (6703) with no retained expert.",
       "action_dim": 7,
-      "clock": "5 Hz policy · 120 Hz physics · 24 substeps",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
       "entrypoint": "Source simulator on axis2 via evaluate_jf.py fr3v2_jf_pick_place",
-      "expert_status": "Five object-specific state teachers and one shared visual student for each stage.",
+      "expert_status": "Awaiting full evaluation at 30 Hz",
       "resources": {
         "assets": [
           "central/store/jf-source/my_manipgen/runs/six_task_sysid_20261028",
@@ -2217,67 +2198,42 @@
       },
       "aliases": [],
       "by_task": "by-task/fr3v2_jf_pick_place",
-      "scores": [
-        34,
-        35,
-        37,
-        39,
-        41,
-        43,
-        46,
-        47,
-        49,
-        51,
-        53,
-        55
-      ],
+      "scores": [],
       "embodiment_id": "franka_fr3v2",
-      "runtime": "JF source simulator"
+      "runtime": "JF source simulator",
+      "control_revision": "28f6592f02cf147229bfc132967294e7d298bab9"
+    },
+    {
+      "id": "i2rt_assembly5000",
+      "canonical_id": "i2rt_assembly5000",
+      "aliases": [],
+      "scores": [],
+      "task": "Assembly5000",
+      "embodiment": "Dual I2RT/YAM · shared tabletop",
+      "embodiment_id": "i2rt_yam",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "runtime": "OmniReset",
+      "by_task": "by-task/i2rt_assembly5000",
+      "observation_dim": 1009,
+      "action_dim": 7,
+      "start": "Home with a prepared part and fixture, or a saved upstream state for a downstream skill.",
+      "success": "Complete the ordered grasp, lift, approach and insertion milestones. Keep the part grasped and seated in its fixture for the configured settling interval.",
+      "expert_status": "Weights on axis. Full evaluation pending.",
+      "resources": {
+        "assets": [
+          "by-task/i2rt_assembly5000/assets"
+        ],
+        "trajectories": [],
+        "experts": [
+          "by-task/i2rt_assembly5000/experts"
+        ],
+        "reset_banks": [
+          "by-task/i2rt_assembly5000/reset_banks"
+        ]
+      }
     }
   ],
   "evaluations": [
-    {
-      "task": "5033",
-      "policy": "5033",
-      "group": "primary",
-      "protocol": "Complete 40 initial states × 4 product cases",
-      "training_embodiment": "franka_panda",
-      "evaluation_embodiment": "franka_panda",
-      "checkpoint_sha256": {
-        "checkpoint.pt": "0c84df428c69f4c94f62df16652943207c05fc23907e5233280f1ab1a17aaf22"
-      },
-      "successes": 121,
-      "attempts": 160,
-      "evidence": [
-        {
-          "receipt": "5033-product",
-          "protocol": "Complete 40 initial states × 4 product cases",
-          "successes": 121,
-          "attempts": 160
-        }
-      ]
-    },
-    {
-      "task": "5716",
-      "policy": "5716",
-      "group": "primary",
-      "protocol": "Every one of the 36,836 published Isaac-qualified curriculum states exactly once. The 11,160 offline-rejected candidates are outside this qualified pool; online reset rejection remains in the full requested denominator. Original geometry, physical gates, stage clocks and native Gaussian mean actions; curriculum coverage, not a product evaluation.",
-      "training_embodiment": "franka_panda",
-      "evaluation_embodiment": "franka_panda",
-      "checkpoint_sha256": {
-        "checkpoint.pt": "a452cb75e04e15fd346245cc68dae715b80aa48a460956fa57ba27aac97a975a"
-      },
-      "successes": 32703,
-      "attempts": 36836,
-      "evidence": [
-        {
-          "receipt": "5716",
-          "protocol": "Every one of the 36,836 published Isaac-qualified curriculum states exactly once. The 11,160 offline-rejected candidates are outside this qualified pool; online reset rejection remains in the full requested denominator. Original geometry, physical gates, stage clocks and native Gaussian mean actions; curriculum coverage, not a product evaluation.",
-          "successes": 32703,
-          "attempts": 36836
-        }
-      ]
-    },
     {
       "task": "blind_assembly",
       "policy": "Archived SAC approach and PPO insertion",
@@ -2346,20 +2302,20 @@
       "task": "franka1000",
       "policy": "franka1000",
       "group": "primary",
-      "protocol": "All 1000 delivered named object slots (982 distinct collision geometries), one fixed seeded continuous-home request per slot. Native 20 Hz SysID controller and original bilateral-grasp/lift checker, no actor update. Initial observations are saved before policy execution.",
+      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
       "training_embodiment": "franka_panda",
       "evaluation_embodiment": "franka_panda",
       "checkpoint_sha256": {
         "actor.pt": "71b5ecdb2613564bd60a6986bb9fb0f9a3d5c91cba34801f15443e5b1ee91b00"
       },
-      "successes": 996,
+      "successes": 906,
       "attempts": 1000,
       "evidence": [
         {
           "receipt": "franka1000",
-          "protocol": "All 1000 delivered named object slots (982 distinct collision geometries), one fixed seeded continuous-home request per slot. Native 20 Hz SysID controller and original bilateral-grasp/lift checker, no actor update. Initial observations are saved before policy execution.",
-          "successes": 996,
-          "attempts": 1000
+          "successes": 906,
+          "attempts": 1000,
+          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
         }
       ]
     },
@@ -2730,20 +2686,20 @@
       "task": "panda_grasp1000",
       "policy": "panda_grasp1000",
       "group": "primary",
-      "protocol": "All 1000 delivered named object slots (982 distinct collision geometries), one fixed seeded continuous-home request per slot. Native 20 Hz SysID controller and original bilateral-grasp/lift checker, no actor update. Initial observations are saved before policy execution.",
+      "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay.",
       "training_embodiment": "franka_panda",
       "evaluation_embodiment": "franka_panda",
       "checkpoint_sha256": {
         "actor.pt": "71b5ecdb2613564bd60a6986bb9fb0f9a3d5c91cba34801f15443e5b1ee91b00"
       },
-      "successes": 997,
+      "successes": 903,
       "attempts": 1000,
       "evidence": [
         {
           "receipt": "panda_grasp1000",
-          "protocol": "All 1000 delivered named object slots (982 distinct collision geometries), one fixed seeded continuous-home request per slot. Native 20 Hz SysID controller and original bilateral-grasp/lift checker, no actor update. Initial observations are saved before policy execution.",
-          "successes": 997,
-          "attempts": 1000
+          "successes": 903,
+          "attempts": 1000,
+          "protocol": "All 1,000 fixed object slots, seed 20261119. Frozen actor, shared Franka arm, online IK, rolling quintic, PD 600/500 and task gripper without added delay."
         }
       ]
     },
@@ -3297,934 +3253,6 @@
       ]
     },
     {
-      "task": "fr3v2_jf_pick",
-      "policy": "pick_6671",
-      "group": "object butter",
-      "protocol": "Pick from sealed home starts for butter",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "96136219111f94041528c18eb99afce1161054ad681740a7e540641bca053648"
-      },
-      "successes": 995,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6671-full-retry3-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 995,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick",
-      "policy": "Object-specific state teachers",
-      "group": "primary",
-      "protocol": "Pick from sealed home starts across all five groceries using the designated teacher for each object",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick_6671": "96136219111f94041528c18eb99afce1161054ad681740a7e540641bca053648",
-        "pick_6672": "f74ec9b397f43e36ef7217cfd7d2d0ba25fcb6c42c0096419e17b1f9a27fe994",
-        "pick_6673": "81b289c81f7f0158da0a7458b07c5df254c314d719ca17fdbeb6874aab3c0f68",
-        "pick_6674": "15c76c45806b7b1538d4f9831a5e2dce25104b07b58402e7de4dadedd361c2b3",
-        "pick_6675": "c4d2c49bdcca29bb9cf4b0edb138e0c0048c271be47eaaec5c7357c5773da01b"
-      },
-      "successes": 4957,
-      "attempts": 5000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6671-full-retry3-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 995,
-          "attempts": 1000
-        },
-        {
-          "receipt": "fr3-teacher-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 991,
-          "attempts": 1000
-        },
-        {
-          "receipt": "fr3-teacher-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 982,
-          "attempts": 1000
-        },
-        {
-          "receipt": "fr3-teacher-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 996,
-          "attempts": 1000
-        },
-        {
-          "receipt": "fr3-teacher-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 993,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "pick + place 6671",
-      "group": "object butter",
-      "protocol": "Full chain from sealed home starts for butter",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick": "96136219111f94041528c18eb99afce1161054ad681740a7e540641bca053648",
-        "place": "7598d2a35b516948392bf9e863d9c05becaa1d30cfb44d1a3089423ef4611148"
-      },
-      "successes": 703,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6671-full-retry3-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 703,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "Object-specific state teachers",
-      "group": "primary",
-      "protocol": "Full chain from sealed home starts across all five groceries using the designated teacher for each object",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick_6671": "96136219111f94041528c18eb99afce1161054ad681740a7e540641bca053648",
-        "pick_6672": "f74ec9b397f43e36ef7217cfd7d2d0ba25fcb6c42c0096419e17b1f9a27fe994",
-        "pick_6673": "81b289c81f7f0158da0a7458b07c5df254c314d719ca17fdbeb6874aab3c0f68",
-        "pick_6674": "15c76c45806b7b1538d4f9831a5e2dce25104b07b58402e7de4dadedd361c2b3",
-        "pick_6675": "c4d2c49bdcca29bb9cf4b0edb138e0c0048c271be47eaaec5c7357c5773da01b",
-        "place_6671": "7598d2a35b516948392bf9e863d9c05becaa1d30cfb44d1a3089423ef4611148",
-        "place_6672": "c71b8e74b278faa4da185035685903471254055e4dc03924dc8d24174ee0ed69",
-        "place_6673": "a6b3d3970c7c36cbe3775efb5fbf2eaf2653e54b5f8ec383b76f54071b18b17a",
-        "place_6674": "e4bcc8408a9dd00236cb51ca6e14b6448d4aa8bcf748a44b4c27044ecc59218b",
-        "place_6675": "6c7598f2dddf7b9e1c7cc6d508f396cc1ca7dc60d19c5603fa624973157dfb48"
-      },
-      "successes": 3027,
-      "attempts": 5000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6671-full-retry3-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 703,
-          "attempts": 1000
-        },
-        {
-          "receipt": "fr3-teacher-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 801,
-          "attempts": 1000
-        },
-        {
-          "receipt": "fr3-teacher-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 602,
-          "attempts": 1000
-        },
-        {
-          "receipt": "fr3-teacher-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 266,
-          "attempts": 1000
-        },
-        {
-          "receipt": "fr3-teacher-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 655,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick",
-      "policy": "pick_6672",
-      "group": "object orange juice",
-      "protocol": "Pick from sealed home starts for orange juice",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "f74ec9b397f43e36ef7217cfd7d2d0ba25fcb6c42c0096419e17b1f9a27fe994"
-      },
-      "successes": 991,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 991,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "pick + place 6672",
-      "group": "object orange juice",
-      "protocol": "Full chain from sealed home starts for orange juice",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick": "f74ec9b397f43e36ef7217cfd7d2d0ba25fcb6c42c0096419e17b1f9a27fe994",
-        "place": "c71b8e74b278faa4da185035685903471254055e4dc03924dc8d24174ee0ed69"
-      },
-      "successes": 801,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 801,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick",
-      "policy": "pick_6673",
-      "group": "object chocolate pudding",
-      "protocol": "Pick from sealed home starts for chocolate pudding",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "81b289c81f7f0158da0a7458b07c5df254c314d719ca17fdbeb6874aab3c0f68"
-      },
-      "successes": 982,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 982,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "pick + place 6673",
-      "group": "object chocolate pudding",
-      "protocol": "Full chain from sealed home starts for chocolate pudding",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick": "81b289c81f7f0158da0a7458b07c5df254c314d719ca17fdbeb6874aab3c0f68",
-        "place": "a6b3d3970c7c36cbe3775efb5fbf2eaf2653e54b5f8ec383b76f54071b18b17a"
-      },
-      "successes": 602,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 602,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick",
-      "policy": "pick_6674",
-      "group": "object barbecue sauce",
-      "protocol": "Pick from sealed home starts for barbecue sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "15c76c45806b7b1538d4f9831a5e2dce25104b07b58402e7de4dadedd361c2b3"
-      },
-      "successes": 996,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 996,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "pick + place 6674",
-      "group": "object barbecue sauce",
-      "protocol": "Full chain from sealed home starts for barbecue sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick": "15c76c45806b7b1538d4f9831a5e2dce25104b07b58402e7de4dadedd361c2b3",
-        "place": "e4bcc8408a9dd00236cb51ca6e14b6448d4aa8bcf748a44b4c27044ecc59218b"
-      },
-      "successes": 266,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 266,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick",
-      "policy": "pick_6675",
-      "group": "object tomato sauce",
-      "protocol": "Pick from sealed home starts for tomato sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "c4d2c49bdcca29bb9cf4b0edb138e0c0048c271be47eaaec5c7357c5773da01b"
-      },
-      "successes": 993,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 993,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "pick + place 6675",
-      "group": "object tomato sauce",
-      "protocol": "Full chain from sealed home starts for tomato sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick": "c4d2c49bdcca29bb9cf4b0edb138e0c0048c271be47eaaec5c7357c5773da01b",
-        "place": "6c7598f2dddf7b9e1c7cc6d508f396cc1ca7dc60d19c5603fa624973157dfb48"
-      },
-      "successes": 655,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 655,
-          "attempts": 1000
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick",
-      "policy": "pick_student",
-      "group": "primary",
-      "protocol": "Pick from sealed home starts across all five groceries",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda"
-      },
-      "successes": 993,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6671-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 198,
-          "attempts": 200
-        },
-        {
-          "receipt": "fr3-student-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 200,
-          "attempts": 200
-        },
-        {
-          "receipt": "fr3-student-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 196,
-          "attempts": 200
-        },
-        {
-          "receipt": "fr3-student-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 199,
-          "attempts": 200
-        },
-        {
-          "receipt": "fr3-student-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 200,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick",
-      "policy": "pick_student",
-      "group": "object butter",
-      "protocol": "Pick from sealed home starts for butter",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda"
-      },
-      "successes": 198,
-      "attempts": 200,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6671-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 198,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "pick + place student",
-      "group": "primary",
-      "protocol": "Full chain from sealed home starts across all five groceries",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda",
-        "place": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 550,
-      "attempts": 1000,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6671-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 133,
-          "attempts": 200
-        },
-        {
-          "receipt": "fr3-student-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 158,
-          "attempts": 200
-        },
-        {
-          "receipt": "fr3-student-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 85,
-          "attempts": 200
-        },
-        {
-          "receipt": "fr3-student-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 52,
-          "attempts": 200
-        },
-        {
-          "receipt": "fr3-student-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 122,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "pick + place student",
-      "group": "object butter",
-      "protocol": "Full chain from sealed home starts for butter",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda",
-        "place": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 133,
-      "attempts": 200,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6671-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 133,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick",
-      "policy": "pick_student",
-      "group": "object orange juice",
-      "protocol": "Pick from sealed home starts for orange juice",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda"
-      },
-      "successes": 200,
-      "attempts": 200,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 200,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "pick + place student",
-      "group": "object orange juice",
-      "protocol": "Full chain from sealed home starts for orange juice",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda",
-        "place": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 158,
-      "attempts": 200,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 158,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick",
-      "policy": "pick_student",
-      "group": "object chocolate pudding",
-      "protocol": "Pick from sealed home starts for chocolate pudding",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda"
-      },
-      "successes": 196,
-      "attempts": 200,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 196,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "pick + place student",
-      "group": "object chocolate pudding",
-      "protocol": "Full chain from sealed home starts for chocolate pudding",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda",
-        "place": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 85,
-      "attempts": 200,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 85,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick",
-      "policy": "pick_student",
-      "group": "object barbecue sauce",
-      "protocol": "Pick from sealed home starts for barbecue sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda"
-      },
-      "successes": 199,
-      "attempts": 200,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 199,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "pick + place student",
-      "group": "object barbecue sauce",
-      "protocol": "Full chain from sealed home starts for barbecue sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda",
-        "place": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 52,
-      "attempts": 200,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 52,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick",
-      "policy": "pick_student",
-      "group": "object tomato sauce",
-      "protocol": "Pick from sealed home starts for tomato sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda"
-      },
-      "successes": 200,
-      "attempts": 200,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 200,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "policy": "pick + place student",
-      "group": "object tomato sauce",
-      "protocol": "Full chain from sealed home starts for tomato sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "pick": "3a8e021e4b02ddaa3360f9a60f0a22678e5a2726dad6a8d69f640fa7fafafdda",
-        "place": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 122,
-      "attempts": 200,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 122,
-          "attempts": 200
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "place_6671",
-      "group": "object butter",
-      "protocol": "Place from valid physical handoffs for butter",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "7598d2a35b516948392bf9e863d9c05becaa1d30cfb44d1a3089423ef4611148"
-      },
-      "successes": 703,
-      "attempts": 703,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6671-full-retry3-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 703,
-          "attempts": 703
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "Object-specific state teachers",
-      "group": "primary",
-      "protocol": "Place from valid physical handoffs across all five groceries using the designated teacher for each object",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "place_6671": "7598d2a35b516948392bf9e863d9c05becaa1d30cfb44d1a3089423ef4611148",
-        "place_6672": "c71b8e74b278faa4da185035685903471254055e4dc03924dc8d24174ee0ed69",
-        "place_6673": "a6b3d3970c7c36cbe3775efb5fbf2eaf2653e54b5f8ec383b76f54071b18b17a",
-        "place_6674": "e4bcc8408a9dd00236cb51ca6e14b6448d4aa8bcf748a44b4c27044ecc59218b",
-        "place_6675": "6c7598f2dddf7b9e1c7cc6d508f396cc1ca7dc60d19c5603fa624973157dfb48"
-      },
-      "successes": 3027,
-      "attempts": 3041,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6671-full-retry3-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 703,
-          "attempts": 703
-        },
-        {
-          "receipt": "fr3-teacher-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 801,
-          "attempts": 805
-        },
-        {
-          "receipt": "fr3-teacher-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 602,
-          "attempts": 606
-        },
-        {
-          "receipt": "fr3-teacher-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 266,
-          "attempts": 271
-        },
-        {
-          "receipt": "fr3-teacher-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 655,
-          "attempts": 656
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "place_6672",
-      "group": "object orange juice",
-      "protocol": "Place from valid physical handoffs for orange juice",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "c71b8e74b278faa4da185035685903471254055e4dc03924dc8d24174ee0ed69"
-      },
-      "successes": 801,
-      "attempts": 805,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 801,
-          "attempts": 805
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "place_6673",
-      "group": "object chocolate pudding",
-      "protocol": "Place from valid physical handoffs for chocolate pudding",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "a6b3d3970c7c36cbe3775efb5fbf2eaf2653e54b5f8ec383b76f54071b18b17a"
-      },
-      "successes": 602,
-      "attempts": 606,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 602,
-          "attempts": 606
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "place_6674",
-      "group": "object barbecue sauce",
-      "protocol": "Place from valid physical handoffs for barbecue sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "e4bcc8408a9dd00236cb51ca6e14b6448d4aa8bcf748a44b4c27044ecc59218b"
-      },
-      "successes": 266,
-      "attempts": 271,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 266,
-          "attempts": 271
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "place_6675",
-      "group": "object tomato sauce",
-      "protocol": "Place from valid physical handoffs for tomato sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "6c7598f2dddf7b9e1c7cc6d508f396cc1ca7dc60d19c5603fa624973157dfb48"
-      },
-      "successes": 655,
-      "attempts": 656,
-      "evidence": [
-        {
-          "receipt": "fr3-teacher-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 655,
-          "attempts": 656
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "place_student",
-      "group": "primary",
-      "protocol": "Place from valid physical handoffs across all five groceries",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 550,
-      "attempts": 554,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6671-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 133,
-          "attempts": 133
-        },
-        {
-          "receipt": "fr3-student-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 158,
-          "attempts": 161
-        },
-        {
-          "receipt": "fr3-student-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 85,
-          "attempts": 85
-        },
-        {
-          "receipt": "fr3-student-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 52,
-          "attempts": 52
-        },
-        {
-          "receipt": "fr3-student-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 122,
-          "attempts": 123
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "place_student",
-      "group": "object butter",
-      "protocol": "Place from valid physical handoffs for butter",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 133,
-      "attempts": 133,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6671-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 133,
-          "attempts": 133
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "place_student",
-      "group": "object orange juice",
-      "protocol": "Place from valid physical handoffs for orange juice",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 158,
-      "attempts": 161,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6672-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 158,
-          "attempts": 161
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "place_student",
-      "group": "object chocolate pudding",
-      "protocol": "Place from valid physical handoffs for chocolate pudding",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 85,
-      "attempts": 85,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6673-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 85,
-          "attempts": 85
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "place_student",
-      "group": "object barbecue sauce",
-      "protocol": "Place from valid physical handoffs for barbecue sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 52,
-      "attempts": 52,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6674-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 52,
-          "attempts": 52
-        }
-      ]
-    },
-    {
-      "task": "fr3v2_jf_place",
-      "policy": "place_student",
-      "group": "object tomato sauce",
-      "protocol": "Place from valid physical handoffs for tomato sauce",
-      "training_embodiment": "franka_fr3v2",
-      "evaluation_embodiment": "franka_fr3v2",
-      "checkpoint_sha256": {
-        "actor": "4c87a2e262f16132d1757291183e8d30609cd375fc743b0e9fc6ed863d3fbab8"
-      },
-      "successes": 122,
-      "attempts": 123,
-      "evidence": [
-        {
-          "receipt": "fr3-student-6675-full-fixed-panel",
-          "protocol": "Native FR3 fixed normal-home proposals; Pick, conditional Place and complete-chain denominators recorded separately",
-          "successes": 122,
-          "attempts": 123
-        }
-      ]
-    },
-    {
       "task": "i2rt_task10717",
       "policy": "Retained frame-history actor 63bab1cf299b",
       "group": "repeatability",
@@ -4406,118 +3434,7 @@
       }
     ]
   },
-  "source_fr3v2_full_episodes": [
-    {
-      "task": "fr3v2_jf_pick_place",
-      "object_id": 6671,
-      "policy": "teacher",
-      "requested": 1000,
-      "picked": 995,
-      "place_attempts": 703,
-      "place_successes": 703,
-      "server_receipt": "fr3-teacher-6671-full-retry3-fixed-panel",
-      "receipt_sha256": "2f5085b92b7a7bc9fc316327e3bb002e77cbce909b97a02b90479b5a80bb5a70"
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "object_id": 6672,
-      "policy": "teacher",
-      "requested": 1000,
-      "picked": 991,
-      "place_attempts": 805,
-      "place_successes": 801,
-      "server_receipt": "fr3-teacher-6672-full-fixed-panel",
-      "receipt_sha256": "ab928b6a14e332cded03b85b9a0ebf824c03b50f21630605268f919f098d82c2"
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "object_id": 6673,
-      "policy": "teacher",
-      "requested": 1000,
-      "picked": 982,
-      "place_attempts": 606,
-      "place_successes": 602,
-      "server_receipt": "fr3-teacher-6673-full-fixed-panel",
-      "receipt_sha256": "5ffd301afc088c66abb03c9eddcf6800169bcd012fefaa1d225f91a8a5761666"
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "object_id": 6674,
-      "policy": "teacher",
-      "requested": 1000,
-      "picked": 996,
-      "place_attempts": 271,
-      "place_successes": 266,
-      "server_receipt": "fr3-teacher-6674-full-fixed-panel",
-      "receipt_sha256": "5995a03d727d016c10dc8b07053ac9bb85f015a9758d014cfd08495c81a30d73"
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "object_id": 6675,
-      "policy": "teacher",
-      "requested": 1000,
-      "picked": 993,
-      "place_attempts": 656,
-      "place_successes": 655,
-      "server_receipt": "fr3-teacher-6675-full-fixed-panel",
-      "receipt_sha256": "fd12482defc3f4e2d6ebb5cfaffef7c6ac1fd48df230dae75d36b84635244763"
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "object_id": 6671,
-      "policy": "student",
-      "requested": 200,
-      "picked": 198,
-      "place_attempts": 133,
-      "place_successes": 133,
-      "server_receipt": "fr3-student-6671-full-fixed-panel",
-      "receipt_sha256": "de93f234ae09b4eddf63a38e384f95d6804f2ee996c3fa872be7f682746cc4f3"
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "object_id": 6672,
-      "policy": "student",
-      "requested": 200,
-      "picked": 200,
-      "place_attempts": 161,
-      "place_successes": 158,
-      "server_receipt": "fr3-student-6672-full-fixed-panel",
-      "receipt_sha256": "68b976c82f582143e602e3cf332beb83858b45f458ed2bdc2919ec9b95f777b4"
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "object_id": 6673,
-      "policy": "student",
-      "requested": 200,
-      "picked": 196,
-      "place_attempts": 85,
-      "place_successes": 85,
-      "server_receipt": "fr3-student-6673-full-fixed-panel",
-      "receipt_sha256": "e6a9c9686f9196396b5b2188cec26beac910c21b55625bc7518a76805637abfb"
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "object_id": 6674,
-      "policy": "student",
-      "requested": 200,
-      "picked": 199,
-      "place_attempts": 52,
-      "place_successes": 52,
-      "server_receipt": "fr3-student-6674-full-fixed-panel",
-      "receipt_sha256": "0001a37e74f2190456d9a2219da58c2495225ee6c5a9ec81835f4f0e457e4eb0"
-    },
-    {
-      "task": "fr3v2_jf_pick_place",
-      "object_id": 6675,
-      "policy": "student",
-      "requested": 200,
-      "picked": 200,
-      "place_attempts": 123,
-      "place_successes": 122,
-      "server_receipt": "fr3-student-6675-full-fixed-panel",
-      "receipt_sha256": "68b572eee61729b21f4f3a3e9e401d318506013e304bcc8bb49e16a87e6dd8b4"
-    }
-  ],
+  "source_fr3v2_full_episodes": [],
   "arx10717_availability_receipt": "receipts/arx10717-source-search.json",
   "i2rt_physics_qualification": {
     "robot": "I2RT ABC Box V4, dual arm",
@@ -4547,7 +3464,6 @@
     "server_receipt": "evaluations/experts-30hz-1116/qualification.json"
   },
   "evaluation_progress": {
-    "completed": 43,
-    "total": 60
+    "tasks_with_results": 15
   }
 }

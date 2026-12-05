@@ -1,17 +1,17 @@
 {
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-05",
   "host": "axis",
   "root": "/localdisk/artifacts_shared/axis-omnireset/task-library/v1",
   "source_revision": "f97139a7c2336afb3ac803beb3bc81550e090469",
   "coverage": {
-    "registry_ids": 45,
-    "implementations": 40,
+    "registry_ids": 47,
+    "implementations": 42,
     "native_source_tasks": [
       "fr3v2_jf_pick",
       "fr3v2_jf_place",
       "fr3v2_jf_pick_place"
     ],
-    "catalog_ids": 48,
+    "catalog_ids": 50,
     "aliases": {
       "panda_task5033": "5033",
       "panda_task5716": "5716",
@@ -2231,6 +2231,62 @@
           "by-task/i2rt_assembly5000/reset_banks"
         ]
       }
+    },
+    {
+      "id": "i2rt_geely_pick",
+      "canonical_id": "i2rt_geely_pick",
+      "task": "Geely M16 pile pick",
+      "aliases": [],
+      "scores": [],
+      "embodiment": "Dual I2RT/YAM · shared tabletop",
+      "embodiment_id": "i2rt_yam",
+      "runtime": "OmniReset",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "start": "Choose geely_seed7 (24 parts, default) or yam_dense (32 parts). Set target to any instance in the pile. Both default to bolt_14.",
+      "success": "For 0.4 continuous seconds (60 physics steps), both fingertips of the same hand must each exert more than 0.001 N, all measured non-finger contacts must be at most 0.001 N, and the lowest point of the designated part must be strictly above the source rim. The episode ends with the part in hand. Time limit 60 s.",
+      "observation_dim": 565,
+      "action_dim": 14,
+      "by_task": "by-task/i2rt_geely_pick",
+      "resources": {
+        "assets": [
+          "packages/tabletop",
+          "packages/geely-m16-v1"
+        ],
+        "experts": [],
+        "reset_banks": [],
+        "trajectories": []
+      },
+      "expert_status": "No task expert provided.",
+      "entrypoint": "make_task('i2rt_geely_pick', config={'case':'yam_dense'}, out='runs/i2rt_geely_pick')",
+      "control_revision": "4d36271a0f28ba139381b2159efa20445adbaabc"
+    },
+    {
+      "id": "i2rt_geely_sort",
+      "canonical_id": "i2rt_geely_sort",
+      "task": "Geely M16 ordered sorting",
+      "aliases": [],
+      "scores": [],
+      "embodiment": "Dual I2RT/YAM · shared tabletop",
+      "embodiment_id": "i2rt_yam",
+      "runtime": "OmniReset",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "start": "Select geely_seed7 (24 parts), yam_isolated (1), yam_neighbors (3) or yam_dense (32). Sort 2, 1, 1 or 5 specified parts respectively.",
+      "success": "Lift each requested part fully above the rim, then release it in the matching bin. Its entire hull must fit with 1 mm tolerance and settle with bin support for 0.5 s. Complete the sequence in order and retain earlier placements.",
+      "observation_dim": 565,
+      "action_dim": 14,
+      "by_task": "by-task/i2rt_geely_sort",
+      "resources": {
+        "assets": [
+          "packages/tabletop",
+          "packages/geely-m16-v1"
+        ],
+        "experts": [],
+        "reset_banks": [],
+        "trajectories": []
+      },
+      "expert_status": "No task expert provided.",
+      "entrypoint": "make_task('i2rt_geely_sort', config={'case':'geely_seed7'}, out='runs/i2rt_geely_sort')",
+      "control_revision": "4d36271a0f28ba139381b2159efa20445adbaabc"
     }
   ],
   "evaluations": [

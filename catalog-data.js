@@ -2652,6 +2652,100 @@ window.AXIS_ATLAS = {
         "caption": "Frame from the original FR3v2 place simulator recording, object 6671."
       },
       "sourceExpertLabel": "Awaiting 20 Hz evaluation"
+    },
+    {
+      "group": "I2RT",
+      "robot": "Dual I2RT",
+      "profile": "Shared tabletop",
+      "actionDim": 14,
+      "action": "Per arm: three TCP translation increments, three rotation-vector increments and one absolute gripper command. Left arm first, then right. The normalized range is [−1, 1], with 0.01 m and 0.04 rad per axis. Grippers map from closed to 0.0475 m.",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "embodimentId": "i2rt_yam",
+      "id": "i2rt_geely_pick",
+      "title": "Geely M16 pile pick",
+      "description": "Grasp a specified bolt or nut in a pile and hold it fully above the rim.",
+      "obsDim": 565,
+      "obs": "32 padded part poses and velocities, classes, target ranks, four bin volumes, task progress and 58 measured dual-arm values.",
+      "schemaNote": "Each case has one fixed layout.",
+      "expert": null,
+      "aliases": [],
+      "taskRevision": "4d36271a",
+      "sourceExpertLabel": "No task expert",
+      "sourceExpertNote": "No task-specific checkpoint provided.",
+      "start": "Choose geely_seed7 (24 parts, default) or yam_dense (32 parts). Set target to any instance in the pile. Both default to bolt_14.",
+      "successCondition": "For 0.4 continuous seconds (60 physics steps), both fingertips of the same hand must each exert more than 0.001 N, all measured non-finger contacts must be at most 0.001 N, and the lowest point of the designated part must be strictly above the source rim. The episode ends with the part in hand. Time limit 60 s.",
+      "libraryOnly": false,
+      "refs": {
+        "count": 0,
+        "summary": "Fixed settled poses",
+        "length": "No recorded actions.",
+        "notes": "One fixed layout per configuration.",
+        "sources": []
+      },
+      "sources": [
+        {
+          "label": "Configuration and success criteria",
+          "path": "src/axis_omnireset/tasks/geely_sort/README.md"
+        },
+        {
+          "label": "Grasp and sorting checks",
+          "path": "src/axis_omnireset/tasks/geely_sort/checker.py"
+        }
+      ],
+      "render": {
+        "file": "images/i2rt_geely_pick.webp",
+        "kind": "Layout preview",
+        "source": "M16 part meshes and fixed starting poses.",
+        "caption": "Overhead rendering of yam_dense (32 parts). Orange highlights bolt_14. Colors are illustrative.",
+        "alt": "M16 bolts and nuts in the source tray, with bolt_14 highlighted in orange."
+      }
+    },
+    {
+      "group": "I2RT",
+      "robot": "Dual I2RT",
+      "profile": "Shared tabletop",
+      "actionDim": 14,
+      "action": "Per arm: three TCP translation increments, three rotation-vector increments and one absolute gripper command. Left arm first, then right. The normalized range is [−1, 1], with 0.01 m and 0.04 rad per axis. Grippers map from closed to 0.0475 m.",
+      "clock": "30 Hz control · 150 Hz physics · 5 substeps",
+      "embodimentId": "i2rt_yam",
+      "id": "i2rt_geely_sort",
+      "title": "Geely M16 ordered sorting",
+      "description": "Pick designated parts in order and release them into their matching bins.",
+      "obsDim": 565,
+      "obs": "32 padded part poses and velocities, classes, target ranks, four bin volumes, task progress and 58 measured dual-arm values.",
+      "schemaNote": "Each case has one fixed layout.",
+      "expert": null,
+      "aliases": [],
+      "taskRevision": "4d36271a",
+      "sourceExpertLabel": "No task expert",
+      "sourceExpertNote": "No task-specific checkpoint provided.",
+      "start": "Select geely_seed7 (24 parts), yam_isolated (1), yam_neighbors (3) or yam_dense (32). Sort 2, 1, 1 or 5 specified parts respectively.",
+      "successCondition": "Lift each requested part fully above the rim, then release it in the matching bin. Its entire hull must fit with 1 mm tolerance and settle with bin support for 0.5 s. Complete the sequence in order and retain earlier placements.",
+      "libraryOnly": false,
+      "refs": {
+        "count": 0,
+        "summary": "Fixed settled poses",
+        "length": "No recorded actions.",
+        "notes": "One fixed layout per configuration.",
+        "sources": []
+      },
+      "sources": [
+        {
+          "label": "Configuration and success criteria",
+          "path": "src/axis_omnireset/tasks/geely_sort/README.md"
+        },
+        {
+          "label": "Grasp and sorting checks",
+          "path": "src/axis_omnireset/tasks/geely_sort/checker.py"
+        }
+      ],
+      "render": {
+        "file": "images/i2rt_geely_sort.webp",
+        "kind": "Layout preview",
+        "source": "M16 part meshes and fixed starting poses.",
+        "caption": "Overhead rendering of geely_seed7 (24 parts). Orange highlights bolt_14. Colors are illustrative.",
+        "alt": "M16 bolts and nuts in the source tray, with bolt_14 highlighted in orange."
+      }
     }
   ],
   "bestExperts": {

@@ -1,6 +1,6 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Task library and expert evaluations · Axis OmniReset</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{font:16px/1.5 Inter,Arial,sans-serif;color:#232721;background:#f6f6f1;margin:0}@font-face{font-family:Inter;src:url(assets/inter-latin.woff2)}header,main,footer{max-width:1160px;margin:auto;padding:22px clamp(16px,3vw,40px)}header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #bebfb7}header strong{letter-spacing:.08em}a{color:#255d49;text-underline-offset:.18em}h1{font-size:clamp(34px,5vw,62px);line-height:1.05;margin:1em 0 .25em;letter-spacing:-.05em}h2{margin:2em 0 .5em}p{max-width:82ch}nav{display:flex;gap:14px;flex-wrap:wrap}code{font-size:.88em;overflow-wrap:anywhere}details{scroll-margin-top:12px;background:#fff;border:1px solid #ddded7;border-radius:6px;margin:6px 0}details[open]{border-color:#759883}summary{cursor:pointer;padding:14px 16px}summary strong{margin-right:12px}summary small{float:right;color:#43584c}details>div{padding:0 18px 12px}dt{font-weight:650;margin-top:12px}dd{margin:2px 0}ul{padding-left:22px}li{margin:.25em 0}table{border-collapse:collapse;width:100%}td,th{text-align:left;border-bottom:1px solid #ddd;padding:7px 8px;vertical-align:top}input{width:100%;padding:10px 12px;font:inherit;border:1px solid #afb8ae;border-radius:4px}footer{margin-top:3em} @media(max-width:650px){summary small{float:none;display:block}td,th{padding:4px;font-size:14px}}</style></head><body><header><strong>AXIS / OmniReset</strong><a href="index.html">Task atlas</a></header><main><h1>Task library</h1>
-<p>40 OmniReset environments, 5 aliases and 3 original FR3v2 tasks on <code>axis</code>. Open a task for its starting conditions, success criterion, dimensions, files and frozen-policy results. 15 distinct tasks have qualified scores. Panda and FR3v2 use 20 Hz control and six 120 Hz physics steps with joint PD gains of 600/500. Franka scores require a full evaluation with this drive. Scores are published after every required start for that model has been evaluated. For tasks with several evaluated experts, the summary shows the highest rate on that task and robot. Each result identifies its policy and evaluation conditions. Updated 2026-12-04.</p>
-<p>All 26 I2RT tasks use the dual-arm ABC Box V4 robot with joint gains and friction from its USD. Each 30 Hz control action runs for 5 physics steps at 150 Hz. PhysX uses TGS with 64 position iterations and 1 velocity iteration. Each task’s timing and robot parameters were checked on axis.</p>
+<p>42 OmniReset environments, 5 aliases and 3 original FR3v2 tasks on <code>axis</code>. Open a task for its starting conditions, success criterion, dimensions, files and frozen-policy results. 15 distinct tasks have qualified scores. Panda and FR3v2 use 20 Hz control and six 120 Hz physics steps with joint PD gains of 600/500. Franka scores require a full evaluation with this drive. Scores are published after every required start for that model has been evaluated. For tasks with several evaluated experts, the summary shows the highest rate on that task and robot. Each result identifies its policy and evaluation conditions. Updated 2026-12-05.</p>
+<p>Registered I2RT tasks use the dual-arm ABC Box V4 robot with joint gains and friction from its USD. Each 30 Hz control action runs for 5 physics steps at 150 Hz. PhysX uses TGS with 64 position iterations and 1 velocity iteration. The shared physics report covers 26 tasks. Geely Pick and Sort use the same platform.</p>
 <p>Server library root <code>/localdisk/artifacts_shared/axis-omnireset/task-library/v1</code>. Resource paths are relative to this directory. <a href="task-library.json">Download the inventory and evaluation results</a>.</p>
 <nav aria-label="Embodiments"><a href="#group-0">I2RT / YAM</a><a href="#group-1">Franka Panda</a><a href="#group-2">Franka FR3v2</a><a href="#group-3">Dual ARX X5</a><a href="#group-4">Planar point mass</a></nav><p><label for="filter">Find a task or alias</label><input type="search" id="filter" placeholder="Task ID or name"></p>
 <section id="group-0"><h2>I2RT / YAM</h2>
@@ -90,6 +90,32 @@
 <dl>
 <dt>Assets</dt><dd><ul><li><code>packages/tabletop/provider.json</code></li><li><code>packages/yam-geometry-20261106</code></li></ul></dd>
 <dt>Policy files</dt><dd><ul><li><code>central/store/axis/runs/shared_i2rt_experts_20261103/campaign/i2rt_example_default/attempt_00/latest</code></li><li><code>central/store/axis/runs/shared_i2rt_reward_v31_20261103/campaign/i2rt_example_default/attempt_00/latest</code></li><li><code>central/store/axis/runs/shared_i2rt_scale_20261103/campaign/i2rt_example_default/attempt_00/latest</code></li></ul></dd>
+<dt>Trajectories and replay</dt><dd>No released resource located.</dd>
+<dt>Reset banks</dt><dd>No released resource located.</dd>
+</dl></div></details>
+<details id="i2rt_geely_pick" data-aliases="" data-search="i2rt_geely_pick geely m16 pile pick"><summary><strong>Geely M16 pile pick</strong><code>i2rt_geely_pick</code><small>No task expert provided.</small></summary><div><dl>
+<dt>Start</dt><dd>Choose geely_seed7 (24 parts, default) or yam_dense (32 parts). Set target to any instance in the pile. Both default to bolt_14.</dd>
+<dt>Success</dt><dd>For 0.4 continuous seconds (60 physics steps), both fingertips of the same hand must each exert more than 0.001 N, all measured non-finger contacts must be at most 0.001 N, and the lowest point of the designated part must be strictly above the source rim. The episode ends with the part in hand. Time limit 60 s.</dd>
+<dt>Observation / action</dt><dd>565 / 14 · 30 Hz control · 150 Hz physics · 5 substeps</dd>
+<dt>Runtime</dt><dd>make_task(&#x27;i2rt_geely_pick&#x27;, config={&#x27;case&#x27;:&#x27;yam_dense&#x27;}, out=&#x27;runs/i2rt_geely_pick&#x27;)</dd>
+<dt>Expert availability</dt><dd>No task expert provided.</dd>
+<dt>Server directory</dt><dd><code>by-task/i2rt_geely_pick/</code></dd></dl>
+<dl>
+<dt>Assets</dt><dd><ul><li><code>packages/tabletop</code></li><li><code>packages/geely-m16-v1</code></li></ul></dd>
+<dt>Policy files</dt><dd>No released resource located.</dd>
+<dt>Trajectories and replay</dt><dd>No released resource located.</dd>
+<dt>Reset banks</dt><dd>No released resource located.</dd>
+</dl></div></details>
+<details id="i2rt_geely_sort" data-aliases="" data-search="i2rt_geely_sort geely m16 ordered sorting"><summary><strong>Geely M16 ordered sorting</strong><code>i2rt_geely_sort</code><small>No task expert provided.</small></summary><div><dl>
+<dt>Start</dt><dd>Select geely_seed7 (24 parts), yam_isolated (1), yam_neighbors (3) or yam_dense (32). Sort 2, 1, 1 or 5 specified parts respectively.</dd>
+<dt>Success</dt><dd>Lift each requested part fully above the rim, then release it in the matching bin. Its entire hull must fit with 1 mm tolerance and settle with bin support for 0.5 s. Complete the sequence in order and retain earlier placements.</dd>
+<dt>Observation / action</dt><dd>565 / 14 · 30 Hz control · 150 Hz physics · 5 substeps</dd>
+<dt>Runtime</dt><dd>make_task(&#x27;i2rt_geely_sort&#x27;, config={&#x27;case&#x27;:&#x27;geely_seed7&#x27;}, out=&#x27;runs/i2rt_geely_sort&#x27;)</dd>
+<dt>Expert availability</dt><dd>No task expert provided.</dd>
+<dt>Server directory</dt><dd><code>by-task/i2rt_geely_sort/</code></dd></dl>
+<dl>
+<dt>Assets</dt><dd><ul><li><code>packages/tabletop</code></li><li><code>packages/geely-m16-v1</code></li></ul></dd>
+<dt>Policy files</dt><dd>No released resource located.</dd>
 <dt>Trajectories and replay</dt><dd>No released resource located.</dd>
 <dt>Reset banks</dt><dd>No released resource located.</dd>
 </dl></div></details>
